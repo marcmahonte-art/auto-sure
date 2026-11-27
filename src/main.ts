@@ -56,37 +56,37 @@ const CATALOG: CatalogData = {
     {
       name: 'Toyota Camry SE Hybrid',
       description: 'Berline, blanc nacré — finition SE hybride.',
-      image: '/src/assets/images/showroom-toyota-camry-se-hybrid.webp',
+      image: './src/assets/images/showroom-toyota-camry-se-hybrid.webp',
       products: ['gt3-jantes', 'gt3-sellerie', 'gt3-aero'],
     },
     {
       name: 'Skynomad SUV',
       description: 'Grand SUV, gris anthracite.',
-      image: '/src/assets/images/showroom-skynomad-suv.webp',
+      image: './src/assets/images/showroom-skynomad-suv.webp',
       products: ['296-jantes', '296-sellerie', '296-aero'],
     },
     {
       name: 'Changan UNI-V',
       description: 'Berline fastback, gris foncé.',
-      image: '/src/assets/images/showroom-changan-uni-v.webp',
+      image: './src/assets/images/showroom-changan-uni-v.webp',
       products: ['db12-jantes', 'db12-sellerie', 'db12-aero'],
     },
     {
       name: 'Landwind X7 2.0T',
       description: 'SUV compact, or / bronze métallisé.',
-      image: '/src/assets/images/showroom-landwind-x7-2-0t.webp',
+      image: './src/assets/images/showroom-landwind-x7-2-0t.webp',
       products: ['sto-jantes', 'sto-sellerie', 'sto-aero'],
     },
     {
       name: 'Mazda CX-5',
       description: 'SUV, noir profond.',
-      image: '/src/assets/images/showroom-mazda-cx-5.webp',
+      image: './src/assets/images/showroom-mazda-cx-5.webp',
       products: ['gt-ev-jantes', 'gt-ev-sellerie', 'gt-ev-aero'],
     },
     {
       name: 'Jetour Traveller T2',
       description: '4x4 tout-terrain, blanc & noir.',
-      image: '/src/assets/images/showroom-jetour-traveller-t2.webp',
+      image: './src/assets/images/showroom-jetour-traveller-t2.webp',
       products: ['db11-jantes', 'db11-sellerie', 'db11-aero'],
     },
   ],
@@ -97,7 +97,7 @@ const CATALOG: CatalogData = {
       type: 'Train roulant',
       modelName: 'Toyota Camry SE Hybrid',
       price: 6800,
-      image: '/src/assets/images/part_forged_wheel_1795459065168.jpg',
+      image: './src/assets/images/part_forged_wheel_1795459065168.jpg',
       sizes: ['20" / 21"', '21" / 22"', 'Magnésium'],
       variants: [
         { id: 10101, a: true, o: ['20" / 21"'] },
@@ -111,7 +111,7 @@ const CATALOG: CatalogData = {
       type: 'Habitacle',
       modelName: 'Toyota Camry SE Hybrid',
       price: 5400,
-      image: '/src/assets/images/part_sport_seat_1795459064793.jpg',
+      image: './src/assets/images/part_sport_seat_1795459064793.jpg',
       sizes: ['Alcantara Noir', 'Cuir Craie', 'Race-Tex GT'],
       variants: [
         { id: 10104, a: true, o: ['Alcantara Noir'] },
@@ -125,7 +125,7 @@ const CATALOG: CatalogData = {
       type: 'Extérieur',
       modelName: 'Toyota Camry SE Hybrid',
       price: 9800,
-      image: '/src/assets/images/part_carbon_aero_1795459065577.jpg',
+      image: './src/assets/images/part_carbon_aero_1795459065577.jpg',
       sizes: ['Satiné', 'Brillant', 'Carbone Apparent'],
       variants: [
         { id: 10107, a: true, o: ['Satiné'] },
@@ -139,7 +139,7 @@ const CATALOG: CatalogData = {
       type: 'Train roulant',
       modelName: 'Skynomad SUV',
       price: 7400,
-      image: '/src/assets/images/part_forged_wheel_1795459065168.jpg',
+      image: './src/assets/images/part_forged_wheel_1795459065168.jpg',
       sizes: ['20"', '21"', 'Fibre Carbone'],
       variants: [
         { id: 10201, a: true, o: ['20"'] },
@@ -153,7 +153,7 @@ const CATALOG: CatalogData = {
       type: 'Habitacle',
       modelName: 'Skynomad SUV',
       price: 6200,
-      image: '/src/assets/images/part_sport_seat_1795459064793.jpg',
+      image: './src/assets/images/part_sport_seat_1795459064793.jpg',
       sizes: ['Cuir Nero', 'Rosso Daytona', 'Alcantara'],
       variants: [
         { id: 10204, a: true, o: ['Cuir Nero'] },
@@ -167,7 +167,7 @@ const CATALOG: CatalogData = {
       type: 'Extérieur',
       modelName: 'Skynomad SUV',
       price: 11400,
-      image: '/src/assets/images/part_carbon_aero_1795459065577.jpg',
+      image: './src/assets/images/part_carbon_aero_1795459065577.jpg',
       sizes: ['Brillant', 'Satiné', 'Forgé'],
       variants: [
         { id: 10207, a: true, o: ['Brillant'] },
@@ -181,7 +181,7 @@ const CATALOG: CatalogData = {
       type: 'Train roulant',
       modelName: 'Changan UNI-V',
       price: 5800,
-      image: '/src/assets/images/part_forged_wheel_1795459065168.jpg',
+      image: './src/assets/images/part_forged_wheel_1795459065168.jpg',
       sizes: ['21"', '22"', 'Bronze Satiné'],
       variants: [
         { id: 10301, a: true, o: ['21"'] },
@@ -195,7 +195,7 @@ const CATALOG: CatalogData = {
       type: 'Habitacle',
       modelName: 'Changan UNI-V',
       price: 6400,
-      image: '/src/assets/images/part_sport_seat_1795459064793.jpg',
+      image: './src/assets/images/part_sport_seat_1795459064793.jpg',
       sizes: ['Cuir Havane', 'Noir Obsidienne', 'Vert Racing'],
       variants: [
         { id: 10304, a: true, o: ['Cuir Havane'] },
@@ -209,7 +209,7 @@ const CATALOG: CatalogData = {
       type: 'Extérieur',
       modelName: 'Changan UNI-V',
       price: 7800,
-      image: '/src/assets/images/part_carbon_aero_1795459065577.jpg',
+      image: './src/assets/images/part_carbon_aero_1795459065577.jpg',
       sizes: ['2x2 Twill', 'Satiné', 'Noir Laqué'],
       variants: [
         { id: 10307, a: true, o: ['2x2 Twill'] },
@@ -223,7 +223,7 @@ const CATALOG: CatalogData = {
       type: 'Train roulant',
       modelName: 'Landwind X7 2.0T',
       price: 7900,
-      image: '/src/assets/images/part_forged_wheel_1795459065168.jpg',
+      image: './src/assets/images/part_forged_wheel_1795459065168.jpg',
       sizes: ['20"', '21"', 'Magnésium Noir'],
       variants: [
         { id: 10401, a: true, o: ['20"'] },
@@ -237,7 +237,7 @@ const CATALOG: CatalogData = {
       type: 'Habitacle',
       modelName: 'Landwind X7 2.0T',
       price: 5900,
-      image: '/src/assets/images/part_sport_seat_1795459064793.jpg',
+      image: './src/assets/images/part_sport_seat_1795459064793.jpg',
       sizes: ['Nero Cosmus', 'Grigio Titans', 'Surpiqûres Or'],
       variants: [
         { id: 10404, a: true, o: ['Nero Cosmus'] },
@@ -251,7 +251,7 @@ const CATALOG: CatalogData = {
       type: 'Extérieur',
       modelName: 'Landwind X7 2.0T',
       price: 12200,
-      image: '/src/assets/images/part_carbon_aero_1795459065577.jpg',
+      image: './src/assets/images/part_carbon_aero_1795459065577.jpg',
       sizes: ['Carbone Mat', 'Carbone Forgé', 'Brillant'],
       variants: [
         { id: 10407, a: true, o: ['Carbone Mat'] },
@@ -265,7 +265,7 @@ const CATALOG: CatalogData = {
       type: 'Train roulant',
       modelName: 'Mazda CX-5',
       price: 4600,
-      image: '/src/assets/images/part_forged_wheel_1795459065168.jpg',
+      image: './src/assets/images/part_forged_wheel_1795459065168.jpg',
       sizes: ['20"', '21"', '22"'],
       variants: [
         { id: 10501, a: true, o: ['20"'] },
@@ -279,7 +279,7 @@ const CATALOG: CatalogData = {
       type: 'Habitacle',
       modelName: 'Mazda CX-5',
       price: 4900,
-      image: '/src/assets/images/part_sport_seat_1795459064793.jpg',
+      image: './src/assets/images/part_sport_seat_1795459064793.jpg',
       sizes: ['Noir Carbone', 'Blanc Polaire', 'Gris Graphite'],
       variants: [
         { id: 10504, a: true, o: ['Noir Carbone'] },
@@ -293,7 +293,7 @@ const CATALOG: CatalogData = {
       type: 'Extérieur',
       modelName: 'Mazda CX-5',
       price: 6500,
-      image: '/src/assets/images/part_carbon_aero_1795459065577.jpg',
+      image: './src/assets/images/part_carbon_aero_1795459065577.jpg',
       sizes: ['Satiné', 'Brillant', 'Mat'],
       variants: [
         { id: 10507, a: true, o: ['Satiné'] },
@@ -307,7 +307,7 @@ const CATALOG: CatalogData = {
       type: 'Train roulant',
       modelName: 'Jetour Traveller T2',
       price: 5600,
-      image: '/src/assets/images/part_forged_wheel_1795459065168.jpg',
+      image: './src/assets/images/part_forged_wheel_1795459065168.jpg',
       sizes: ['20"', '21"', 'Titane Brossé'],
       variants: [
         { id: 10601, a: true, o: ['20"'] },
@@ -321,7 +321,7 @@ const CATALOG: CatalogData = {
       type: 'Habitacle',
       modelName: 'Jetour Traveller T2',
       price: 6100,
-      image: '/src/assets/images/part_sport_seat_1795459064793.jpg',
+      image: './src/assets/images/part_sport_seat_1795459064793.jpg',
       sizes: ['Bleu Nuit', 'Cuir Camel', 'Noir Pur'],
       variants: [
         { id: 10604, a: true, o: ['Bleu Nuit'] },
@@ -335,7 +335,7 @@ const CATALOG: CatalogData = {
       type: 'Extérieur',
       modelName: 'Jetour Traveller T2',
       price: 8300,
-      image: '/src/assets/images/part_carbon_aero_1795459065577.jpg',
+      image: './src/assets/images/part_carbon_aero_1795459065577.jpg',
       sizes: ['Brillant', 'Satiné', 'Carbone Teinté'],
       variants: [
         { id: 10607, a: true, o: ['Brillant'] },
