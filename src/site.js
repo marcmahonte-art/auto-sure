@@ -1,9 +1,9 @@
 /**
- * SHA-YO AUTO — interactions éditoriales (hors Showroom).
+ * KLASS AUTOMOBILES — interactions éditoriales (hors Showroom).
  * Le composant Showroom est piloté uniquement par src/main.ts, non modifié.
  */
 
-const WHATSAPP_NUMBER = '22673366363';
+const WHATSAPP_NUMBER = '22667868580';
 
 function status(message) {
   const el = document.getElementById('sy-status');
@@ -103,7 +103,7 @@ function initVehicleDialog() {
 
       if (whatsapp) {
         const lines = [
-          'Bonjour SHA-YO AUTO,',
+          'Bonjour KLASS AUTOMOBILES,',
           'Je souhaite connaître le prix de ce véhicule :',
           `Véhicule : ${name}`,
           `Carrosserie : ${vehicleBody}`,
@@ -189,7 +189,7 @@ function initQuoteDialog() {
     }
 
     const lines = [
-      'Bonjour SHA-YO AUTO,',
+      'Bonjour KLASS AUTOMOBILES,',
       `Je suis ${name.value.trim()}.`,
       `Objet : ${subject && subject.value ? subject.value : 'Demande d’information'}.`,
       message && message.value.trim() ? `Message : ${message.value.trim()}` : '',

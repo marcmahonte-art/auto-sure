@@ -1,8 +1,7 @@
 /* ==========================================================================
-   SHA-YO AUTO — Pages éditoriales.
+   KLASS AUTOMOBILES — Pages éditoriales.
    Design system aligné sur showroom.html / src/runway.css :
-   Plus Jakarta Sans, blanc, #151413, #66625C, #C8C8C8, #DFDFDF, rayons 0.
-   Ce fichier ne modifie ni runway.css ni le composant runway-section.
+   Plus Jakarta Sans, blanc, #151413, #66625C, #C8C8C8, #DFDFDF, bleu & rouge Klass.
    ========================================================================== */
 
 :root {
@@ -13,11 +12,11 @@
   --sy-muted: #66625c;
   --sy-line: #c8c8c8;
   --sy-soft: #dfdfdf;
-  --sy-accent: #0e0e0e;
-  --sy-accent-hover: #2b2a27;
-  /* Accent discret : CTA sélectionné, états actifs et petits repères. */
-  --sy-red: #e10600;
-  --sy-red-hover: #c00500;
+  --sy-accent: #0b2fc9;
+  --sy-accent-hover: #08239c;
+  /* Accent Klass Automobiles : bleu royal (logo) + rouge vif. */
+  --sy-red: #dc1414;
+  --sy-red-hover: #b30e0e;
   --sy-on-accent: #ffffff;
 
   --sy-container: 1360px;

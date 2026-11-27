@@ -109,7 +109,7 @@ button:focus-visible, a:focus-visible {
 
 .site-header nav a[aria-current="page"] {
   text-decoration: underline;
-  text-decoration-color: var(--sy-red, #b01820);
+  text-decoration-color: var(--sy-red, #dc1414);
   text-underline-offset: 4px;
 }
 
@@ -137,7 +137,7 @@ button:focus-visible, a:focus-visible {
 }
 
 .header-action:hover {
-  color: var(--sy-red, #b01820);
+  color: var(--sy-red, #dc1414);
 }
 
 .header-action svg {
@@ -165,7 +165,7 @@ button:focus-visible, a:focus-visible {
 }
 
 #open-bag:hover {
-  color: var(--sy-red, #b01820);
+  color: var(--sy-red, #dc1414);
 }
 
 #open-bag [data-cart-count] {
@@ -332,7 +332,7 @@ runway-section.rw {
   --rw-text: var(--rw-c-text, #151413);
   --rw-head: var(--rw-c-text, #151413);
   --rw-muted: var(--rw-c-muted, #66625c);
-  --rw-accent: var(--rw-c-accent, #0e0e0e);
+  --rw-accent: var(--rw-c-accent, #0b2fc9);
   --rw-on-accent: var(--rw-c-on-accent, #ffffff);
   --rw-line: var(--rw-c-line, #c8c8c8);
   --rw-btn-bg: var(--color-primary-button-background, #151413);
