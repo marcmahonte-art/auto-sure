@@ -1,9 +1,9 @@
 /**
- * KLASS AUTOMOBILES — interactions éditoriales (hors Showroom).
+ * AUTO SÛRE SARL — interactions éditoriales (hors Showroom).
  * Le composant Showroom est piloté uniquement par src/main.ts, non modifié.
  */
 
-const WHATSAPP_NUMBER = '22667868580';
+const WHATSAPP_NUMBER = '22676585760';
 
 function status(message) {
   const el = document.getElementById('sy-status');
@@ -103,7 +103,7 @@ function initVehicleDialog() {
 
       if (whatsapp) {
         const lines = [
-          'Bonjour KLASS AUTOMOBILES,',
+          'Bonjour AUTO SÛRE SARL,',
           'Je souhaite connaître le prix de ce véhicule :',
           `Véhicule : ${name}`,
           `Carrosserie : ${vehicleBody}`,
@@ -189,7 +189,7 @@ function initQuoteDialog() {
     }
 
     const lines = [
-      'Bonjour KLASS AUTOMOBILES,',
+      'Bonjour AUTO SÛRE SARL,',
       `Je suis ${name.value.trim()}.`,
       `Objet : ${subject && subject.value ? subject.value : 'Demande d’information'}.`,
       message && message.value.trim() ? `Message : ${message.value.trim()}` : '',
