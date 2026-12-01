@@ -18,9 +18,11 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
     <link rel="stylesheet" href="/src/runway.css" />
     <link rel="stylesheet" href="/src/sections.css" />
+    <link rel="stylesheet" href="/src/home.css" />
   </head>
   <body class="sy-body sy-home">
     <a class="sy-skip-link" href="#contenu">Aller au contenu</a>
+
     <header class="site-header shopify-section-group-header-group" id="top">
       <a href="index.html" class="brand" aria-label="AUTO SÛRE SARL, retour à l’accueil"><img src="/src/assets/images/logo-header.png" alt="AUTO SÛRE SARL" width="256" height="256" /></a>
       <nav aria-label="Navigation principale">
@@ -34,707 +36,438 @@
         <a class="header-action" href="https://wa.me/22676585760" target="_blank" rel="noopener noreferrer" aria-label="Contacter AUTO SÛRE SARL sur WhatsApp">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2Z" /><path d="M8.5 8.5c.3-.7.7-.7 1-.7h.6c.2 0 .5 0 .7.5l.8 1.8c.1.3 0 .5-.1.7l-.4.5c.2.4.5.8.9 1.2.4.4.8.7 1.2.9l.5-.4c.2-.2.4-.2.7-.1l1.8.8c.4.2.5.4.5.7v.6c0 .4-.1.8-.8 1.1-.5.3-1.1.3-1.6.1-2.4-.8-4.2-2.6-5-5-.2-.5-.2-1.1.1-1.6Z" /></svg>
         </a>
-        <button id="open-bag" type="button" aria-label="Ouvrir votre sélection">
-          <svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
-            <path d="M4 8h16l1 16H3L4 8zM8 8V6a4 4 0 0 1 8 0v2" />
-          </svg>
-          <span data-cart-count>0</span>
-        </button>
+        <button class="header-action" type="button" data-quote-open data-subject="Demande de devis">Devis</button>
       </div>
     </header>
+
     <h1 class="sy-sr-only">AUTO SÛRE SARL — Concessionnaire automobile à Ouagadougou.</h1>
-<main id="showroom">
-      <runway-section
-        id="Runway-showroom-maison-auto"
-        class="rw rw--add-icon rw--popup rw--list has-dividers has-border"
-        data-feel="balanced"
-        data-blur="true"
-        data-mblur="true"
-        data-style="ring"
-        data-mstyle="classic"
-        data-fit="true"
-        data-height-mode="original"
-        data-height-vh="100"
-        data-mheight-mode="custom"
-        data-mheight-vh="109"
-        data-reflect="false"
-        data-autoplay="true"
-        data-speed="5000"
-        data-after-add="stay"
-        data-bundle-code=""
-        data-msg-choose="Choisissez une finition pour : [items]"
-        data-msg-error="Impossible d’ajouter à la sélection. Veuillez réessayer."
-        data-msg-soldout="Indisponible"
-        style="--rw-c-stage:#ffffff;--rw-c-panel:#ffffff;--rw-c-text:#151413;--rw-c-muted:#66625c;--rw-c-accent:#0b2fc9;--rw-c-on-accent:#ffffff;--rw-c-line:#c8c8c8;--rw-card:#DFDFDF;--rw-hf:var(--font-heading--family, inherit);--rw-hw:400;--rw-h-d:46px;--rw-h-m:24px;--rw-sub-d:12px;--rw-sub-m:12px;--rw-eyebrow-d:11px;--rw-eyebrow-m:10px;--rw-label-d:10px;--rw-label-m:9px;--rw-chip-d:17px;--rw-chip-m:18px;--rw-ph-d:18px;--rw-ph-m:16px;--rw-pt-size-d:13px;--rw-pt-size-m:12px;--rw-price-d:12px;--rw-price-m:12px;--rw-opt-d:11px;--rw-opt-m:11px;--rw-total-d:16px;--rw-total-m:16px;--rw-thumb-d:92px;--rw-thumb-m:62px;--rw-tag-top:18px;--rw-tag-left:0px;--rw-thumb-radius:0px;--rw-morph:900ms;--rw-bar-r:20px;--rw-panel-w:380px;--rw-panel-pad-d:32px;--rw-radius:0px;--rw-max:none;--rw-speed:5s;--rw-ax:50%;--rw-btn-radius:0px;--rw-pill-radius:30px;--rw-add-radius:20px;"
-      >
-        <div class="rw__sticky">
-          <div class="rw__grid">
-            <div class="rw__left">
-              <div class="rw__head">
-                <div class="rw__intro">
-                  <h2 class="rw__title">Le Showroom.</h2>
-                  <p class="rw__sub">Touchez un repère sur un véhicule pour configurer.</p>
-                </div>
-                <span class="rw__sr" aria-live="polite" aria-atomic="true" data-rw-live></span>
-              </div>
 
-              <div
-                class="rw__stage"
-                data-rw-stage
-                tabindex="0"
-                role="region"
-                aria-roledescription="carousel"
-                aria-label="Le Showroom — utilisez les flèches ou glissez pour changer de modèle"
-              >
-                <div class="rw__actors" data-rw-actors>
-                  <div class="rw__model" data-rw-model data-index="0" aria-hidden="true">
-                    <span class="rw__shadow"></span>
-                    <div class="rw__figure" style="--rw-ar: 1.58;">
-                      <div class="rw__art">
-                        <img
-                          src="/src/assets/images/showroom-toyota-camry-se-hybrid.webp"
-                          loading="eager"
-                          decoding="async"
-                          width="1200"
-                          height="760"
-                          draggable="false"
-                          referrerpolicy="no-referrer"
-                          data-model-image
-                          alt="Toyota Camry SE Hybrid — Berline, Blanc nacré, vue trois-quarts avant"
-                        />
-                        <button class="rw__hit" type="button" data-rw-go="0" aria-label="Modèle 1 : Toyota Camry SE Hybrid" tabindex="-1"></button>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="rw__model" data-rw-model data-index="1" aria-hidden="true">
-                    <span class="rw__shadow"></span>
-                    <div class="rw__figure" style="--rw-ar: 1.58;">
-                      <div class="rw__art">
-                        <img
-                          src="/src/assets/images/showroom-skynomad-suv.webp"
-                          loading="eager"
-                          decoding="async"
-                          width="1200"
-                          height="760"
-                          draggable="false"
-                          referrerpolicy="no-referrer"
-                          data-model-image
-                          alt="Skynomad SUV — Grand SUV, Gris anthracite, vue trois-quarts avant"
-                        />
-                        <button class="rw__hit" type="button" data-rw-go="1" aria-label="Modèle 2 : Skynomad SUV" tabindex="-1"></button>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="rw__model" data-rw-model data-index="2" aria-hidden="true">
-                    <span class="rw__shadow"></span>
-                    <div class="rw__figure" style="--rw-ar: 1.58;">
-                      <div class="rw__art">
-                        <img
-                          src="/src/assets/images/showroom-changan-uni-v.webp"
-                          loading="eager"
-                          decoding="async"
-                          width="1200"
-                          height="760"
-                          draggable="false"
-                          referrerpolicy="no-referrer"
-                          data-model-image
-                          alt="Changan UNI-V — Berline Fastback, Gris foncé, vue trois-quarts avant"
-                        />
-                        <button class="rw__hit" type="button" data-rw-go="2" aria-label="Modèle 3 : Changan UNI-V" tabindex="-1"></button>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="rw__model" data-rw-model data-index="3" aria-hidden="true">
-                    <span class="rw__shadow"></span>
-                    <div class="rw__figure" style="--rw-ar: 1.58;">
-                      <div class="rw__art">
-                        <img
-                          src="/src/assets/images/showroom-landwind-x7-2-0t.webp"
-                          loading="eager"
-                          decoding="async"
-                          width="1200"
-                          height="760"
-                          draggable="false"
-                          referrerpolicy="no-referrer"
-                          data-model-image
-                          alt="Landwind X7 2.0T — SUV Compact, Or / Bronze métallisé, vue trois-quarts avant"
-                        />
-                        <button class="rw__hit" type="button" data-rw-go="3" aria-label="Modèle 4 : Landwind X7 2.0T" tabindex="-1"></button>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="rw__model" data-rw-model data-index="4" aria-hidden="true">
-                    <span class="rw__shadow"></span>
-                    <div class="rw__figure" style="--rw-ar: 1.58;">
-                      <div class="rw__art">
-                        <img
-                          src="/src/assets/images/showroom-mazda-cx-5.webp"
-                          loading="eager"
-                          decoding="async"
-                          width="1200"
-                          height="760"
-                          draggable="false"
-                          referrerpolicy="no-referrer"
-                          data-model-image
-                          alt="Mazda CX-5 — SUV, Noir profond, vue trois-quarts avant"
-                        />
-                        <button class="rw__hit" type="button" data-rw-go="4" aria-label="Modèle 5 : Mazda CX-5" tabindex="-1"></button>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="rw__model" data-rw-model data-index="5" aria-hidden="true">
-                    <span class="rw__shadow"></span>
-                    <div class="rw__figure" style="--rw-ar: 1.58;">
-                      <div class="rw__art">
-                        <img
-                          src="/src/assets/images/showroom-jetour-traveller-t2.webp"
-                          loading="eager"
-                          decoding="async"
-                          width="1200"
-                          height="760"
-                          draggable="false"
-                          referrerpolicy="no-referrer"
-                          data-model-image
-                          alt="Jetour Traveller T2 — 4x4 Tout-Terrain, Blanc &amp; Noir, vue trois-quarts avant"
-                        />
-                        <button class="rw__hit" type="button" data-rw-go="5" aria-label="Modèle 6 : Jetour Traveller T2" tabindex="-1"></button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+    <main id="contenu">
+      <!-- ============================================================ Héro -->
+      <section class="hm-hero" data-hm-hero tabindex="0" role="region" aria-label="Véhicules à la une — utilisez les flèches pour changer de modèle">
+        <div class="hm-hero__copy">
+          <p class="hm-hero__eyebrow">AUTO SÛRE SARL · ZAD, Ouagadougou</p>
+          <h2 class="hm-hero__title">Roulez en<br />confiance.</h2>
 
-                <div class="rw__heroes" data-rw-heroes>
-                  <div
-                    class="rw__hero is-on"
-                    data-rw-hero
-                    data-index="0"
-                    data-name="Toyota Camry SE Hybrid"
-                    data-label="Modèle 1 : Toyota Camry SE Hybrid"
-                    data-probe="/src/assets/images/showroom-toyota-camry-se-hybrid.webp"
-                    aria-hidden="false"
-                  >
-                    <div class="rw__morph">
-                      <span class="rw__shadow"></span>
-                      <div class="rw__figure" style="--rw-ar: 1.58;">
-                        <div class="rw__art">
-                          <img
-                            src="/src/assets/images/showroom-toyota-camry-se-hybrid.webp"
-                            loading="eager"
-                            decoding="async"
-                            width="1200"
-                            height="760"
-                            draggable="false"
-                            referrerpolicy="no-referrer"
-                            data-model-image
-                            alt="Toyota Camry SE Hybrid — Berline, Blanc nacré, vue trois-quarts avant"
-                          />
-                          <button class="rw__zoom" type="button" data-rw-zoom aria-label="Inspecter le modèle : Toyota Camry SE Hybrid" tabindex="0"></button>
-                          <div class="rw__pins">
-                            <button class="rw__pin" type="button" data-rw-pin="1" data-tip="Motorisation + Transmission" style="left:37%;top:77%;--pi:1" aria-label="1 : Motorisation + Transmission" tabindex="-1"><span class="rw__pin-dot">1</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="2" data-tip="État recherché" style="left:57%;top:49%;--pi:2" aria-label="2 : État recherché" tabindex="-1"><span class="rw__pin-dot">2</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="3" data-tip="Budget estimatif" style="left:17%;top:62%;--pi:3" aria-label="3 : Budget estimatif" tabindex="-1"><span class="rw__pin-dot">3</span></button>
-                          </div>
-                        
-                            <button class="rw__pin" type="button" data-rw-pin="4" data-tip="Couleur préférée" style="left:76%;top:40%;--pi:4" aria-label="4 : Couleur préférée" tabindex="-1"><span class="rw__pin-dot">4</span></button>
-</div>
-                      </div>
-                    </div>
-                  </div>
+          <p class="hm-hero__model">
+            <span class="hm-hero__model-name" data-hm-model-name>Toyota Camry SE Hybrid</span>
+            <span class="hm-hero__model-spec" data-hm-model-spec>Berline · Blanc nacré</span>
+          </p>
 
-                  <div
-                    class="rw__hero"
-                    data-rw-hero
-                    data-index="1"
-                    data-name="Skynomad SUV"
-                    data-label="Modèle 2 : Skynomad SUV"
-                    data-probe="/src/assets/images/showroom-skynomad-suv.webp"
-                    aria-hidden="true"
-                  >
-                    <div class="rw__morph">
-                      <span class="rw__shadow"></span>
-                      <div class="rw__figure" style="--rw-ar: 1.58;">
-                        <div class="rw__art">
-                          <img
-                            src="/src/assets/images/showroom-skynomad-suv.webp"
-                            loading="eager"
-                            decoding="async"
-                            width="1200"
-                            height="760"
-                            draggable="false"
-                            referrerpolicy="no-referrer"
-                            data-model-image
-                            alt="Skynomad SUV — Grand SUV, Gris anthracite, vue trois-quarts avant"
-                          />
-                          <button class="rw__zoom" type="button" data-rw-zoom aria-label="Inspecter le modèle : Skynomad SUV" tabindex="-1"></button>
-                          <div class="rw__pins">
-                            <button class="rw__pin" type="button" data-rw-pin="1" data-tip="Motorisation + Transmission" style="left:37%;top:75%;--pi:1" aria-label="1 : Motorisation + Transmission" tabindex="-1"><span class="rw__pin-dot">1</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="2" data-tip="État recherché" style="left:57%;top:42%;--pi:2" aria-label="2 : État recherché" tabindex="-1"><span class="rw__pin-dot">2</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="3" data-tip="Budget estimatif" style="left:17%;top:58%;--pi:3" aria-label="3 : Budget estimatif" tabindex="-1"><span class="rw__pin-dot">3</span></button>
-                          </div>
-                        
-                            <button class="rw__pin" type="button" data-rw-pin="4" data-tip="Couleur préférée" style="left:76%;top:31%;--pi:4" aria-label="4 : Couleur préférée" tabindex="-1"><span class="rw__pin-dot">4</span></button>
-</div>
-                      </div>
-                    </div>
-                  </div>
+          <div class="hm-hero__actions">
+            <a class="sy-btn sy-btn--primary" href="showroom.html">Configurer ce véhicule</a>
+            <a class="sy-btn" href="catalogue.html">Explorer le parc</a>
+          </div>
 
-                  <div
-                    class="rw__hero"
-                    data-rw-hero
-                    data-index="2"
-                    data-name="Changan UNI-V"
-                    data-label="Modèle 3 : Changan UNI-V"
-                    data-probe="/src/assets/images/showroom-changan-uni-v.webp"
-                    aria-hidden="true"
-                  >
-                    <div class="rw__morph">
-                      <span class="rw__shadow"></span>
-                      <div class="rw__figure" style="--rw-ar: 1.58;">
-                        <div class="rw__art">
-                          <img
-                            src="/src/assets/images/showroom-changan-uni-v.webp"
-                            loading="eager"
-                            decoding="async"
-                            width="1200"
-                            height="760"
-                            draggable="false"
-                            referrerpolicy="no-referrer"
-                            data-model-image
-                            alt="Changan UNI-V — Berline Fastback, Gris foncé, vue trois-quarts avant"
-                          />
-                          <button class="rw__zoom" type="button" data-rw-zoom aria-label="Inspecter le modèle : Changan UNI-V" tabindex="-1"></button>
-                          <div class="rw__pins">
-                            <button class="rw__pin" type="button" data-rw-pin="1" data-tip="Motorisation + Transmission" style="left:37%;top:77%;--pi:1" aria-label="1 : Motorisation + Transmission" tabindex="-1"><span class="rw__pin-dot">1</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="2" data-tip="État recherché" style="left:57%;top:49%;--pi:2" aria-label="2 : État recherché" tabindex="-1"><span class="rw__pin-dot">2</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="3" data-tip="Budget estimatif" style="left:17%;top:62%;--pi:3" aria-label="3 : Budget estimatif" tabindex="-1"><span class="rw__pin-dot">3</span></button>
-                          </div>
-                        
-                            <button class="rw__pin" type="button" data-rw-pin="4" data-tip="Couleur préférée" style="left:76%;top:40%;--pi:4" aria-label="4 : Couleur préférée" tabindex="-1"><span class="rw__pin-dot">4</span></button>
-</div>
-                      </div>
-                    </div>
-                  </div>
+          <div class="hm-hero__dots" role="group" aria-label="Choisir le véhicule affiché">
+            <button class="hm-hero__dot" type="button" data-hm-dot aria-current="true" aria-label="Modèle 1 : Toyota Camry SE Hybrid">01</button>
+            <button class="hm-hero__dot" type="button" data-hm-dot aria-current="false" aria-label="Modèle 2 : Skynomad SUV">02</button>
+            <button class="hm-hero__dot" type="button" data-hm-dot aria-current="false" aria-label="Modèle 3 : Jetour Traveller T2">03</button>
+          </div>
+        </div>
 
-                  <div
-                    class="rw__hero"
-                    data-rw-hero
-                    data-index="3"
-                    data-name="Landwind X7 2.0T"
-                    data-label="Modèle 4 : Landwind X7 2.0T"
-                    data-probe="/src/assets/images/showroom-landwind-x7-2-0t.webp"
-                    aria-hidden="true"
-                  >
-                    <div class="rw__morph">
-                      <span class="rw__shadow"></span>
-                      <div class="rw__figure" style="--rw-ar: 1.58;">
-                        <div class="rw__art">
-                          <img
-                            src="/src/assets/images/showroom-landwind-x7-2-0t.webp"
-                            loading="eager"
-                            decoding="async"
-                            width="1200"
-                            height="760"
-                            draggable="false"
-                            referrerpolicy="no-referrer"
-                            data-model-image
-                            alt="Landwind X7 2.0T — SUV Compact, Or / Bronze métallisé, vue trois-quarts avant"
-                          />
-                          <button class="rw__zoom" type="button" data-rw-zoom aria-label="Inspecter le modèle : Landwind X7 2.0T" tabindex="-1"></button>
-                          <div class="rw__pins">
-                            <button class="rw__pin" type="button" data-rw-pin="1" data-tip="Motorisation + Transmission" style="left:37%;top:75%;--pi:1" aria-label="1 : Motorisation + Transmission" tabindex="-1"><span class="rw__pin-dot">1</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="2" data-tip="État recherché" style="left:57%;top:43%;--pi:2" aria-label="2 : État recherché" tabindex="-1"><span class="rw__pin-dot">2</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="3" data-tip="Budget estimatif" style="left:17%;top:58%;--pi:3" aria-label="3 : Budget estimatif" tabindex="-1"><span class="rw__pin-dot">3</span></button>
-                          </div>
-                        
-                            <button class="rw__pin" type="button" data-rw-pin="4" data-tip="Couleur préférée" style="left:76%;top:33%;--pi:4" aria-label="4 : Couleur préférée" tabindex="-1"><span class="rw__pin-dot">4</span></button>
-</div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div
-                    class="rw__hero"
-                    data-rw-hero
-                    data-index="4"
-                    data-name="Mazda CX-5"
-                    data-label="Modèle 5 : Mazda CX-5"
-                    data-probe="/src/assets/images/showroom-mazda-cx-5.webp"
-                    aria-hidden="true"
-                  >
-                    <div class="rw__morph">
-                      <span class="rw__shadow"></span>
-                      <div class="rw__figure" style="--rw-ar: 1.58;">
-                        <div class="rw__art">
-                          <img
-                            src="/src/assets/images/showroom-mazda-cx-5.webp"
-                            loading="eager"
-                            decoding="async"
-                            width="1200"
-                            height="760"
-                            draggable="false"
-                            referrerpolicy="no-referrer"
-                            data-model-image
-                            alt="Mazda CX-5 — SUV, Noir profond, vue trois-quarts avant"
-                          />
-                          <button class="rw__zoom" type="button" data-rw-zoom aria-label="Inspecter le modèle : Mazda CX-5" tabindex="-1"></button>
-                          <div class="rw__pins">
-                            <button class="rw__pin" type="button" data-rw-pin="1" data-tip="Motorisation + Transmission" style="left:37%;top:74%;--pi:1" aria-label="1 : Motorisation + Transmission" tabindex="-1"><span class="rw__pin-dot">1</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="2" data-tip="État recherché" style="left:57%;top:40%;--pi:2" aria-label="2 : État recherché" tabindex="-1"><span class="rw__pin-dot">2</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="3" data-tip="Budget estimatif" style="left:17%;top:56%;--pi:3" aria-label="3 : Budget estimatif" tabindex="-1"><span class="rw__pin-dot">3</span></button>
-                          </div>
-                        
-                            <button class="rw__pin" type="button" data-rw-pin="4" data-tip="Couleur préférée" style="left:76%;top:28%;--pi:4" aria-label="4 : Couleur préférée" tabindex="-1"><span class="rw__pin-dot">4</span></button>
-</div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div
-                    class="rw__hero"
-                    data-rw-hero
-                    data-index="5"
-                    data-name="Jetour Traveller T2"
-                    data-label="Modèle 6 : Jetour Traveller T2"
-                    data-probe="/src/assets/images/showroom-jetour-traveller-t2.webp"
-                    aria-hidden="true"
-                  >
-                    <div class="rw__morph">
-                      <span class="rw__shadow"></span>
-                      <div class="rw__figure" style="--rw-ar: 1.58;">
-                        <div class="rw__art">
-                          <img
-                            src="/src/assets/images/showroom-jetour-traveller-t2.webp"
-                            loading="eager"
-                            decoding="async"
-                            width="1200"
-                            height="760"
-                            draggable="false"
-                            referrerpolicy="no-referrer"
-                            data-model-image
-                            alt="Jetour Traveller T2 — 4x4 Tout-Terrain, Blanc &amp; Noir, vue trois-quarts avant"
-                          />
-                          <button class="rw__zoom" type="button" data-rw-zoom aria-label="Inspecter le modèle : Jetour Traveller T2" tabindex="-1"></button>
-                          <div class="rw__pins">
-                            <button class="rw__pin" type="button" data-rw-pin="1" data-tip="Motorisation + Transmission" style="left:37%;top:74%;--pi:1" aria-label="1 : Motorisation + Transmission" tabindex="-1"><span class="rw__pin-dot">1</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="2" data-tip="État recherché" style="left:57%;top:39%;--pi:2" aria-label="2 : État recherché" tabindex="-1"><span class="rw__pin-dot">2</span></button>
-                            <button class="rw__pin" type="button" data-rw-pin="3" data-tip="Budget estimatif" style="left:17%;top:56%;--pi:3" aria-label="3 : Budget estimatif" tabindex="-1"><span class="rw__pin-dot">3</span></button>
-                          </div>
-                        
-                            <button class="rw__pin" type="button" data-rw-pin="4" data-tip="Couleur préférée" style="left:76%;top:28%;--pi:4" aria-label="4 : Couleur préférée" tabindex="-1"><span class="rw__pin-dot">4</span></button>
-</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <span class="rw__sweep" aria-hidden="true"></span>
-                <span class="rw__cursor" data-rw-cursor aria-hidden="true">
-                  <span class="rw__cursor-in">
-                    <span class="rw__cursor-label rw__cursor-drag">Glisser</span>
-                    <span class="rw__cursor-label rw__cursor-view">Inspecter</span>
-                  </span>
-                </span>
-                <span class="rw__walk" aria-hidden="true"><span class="rw__walk-line"></span></span>
-              </div>
-
-              <div class="rw__controls">
-                <button class="rw__icon rw__prev" type="button" data-rw-prev aria-label="Modèle précédent">
-                  <svg width="26" height="14" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M25 7H1M7 1L1 7l6 6" />
-                  </svg>
-                </button>
-                <div class="rw__ticks">
-                  <button class="rw__tick" type="button" data-rw-tick="0" aria-current="true" aria-label="Modèle 1 : Toyota Camry SE Hybrid">
-                    <span class="rw__tick-bar"></span>
-                    <span class="rw__tick-label">01<span class="rw__tick-name">&nbsp;&nbsp;Toyota Camry SE Hybrid</span></span>
-                  </button>
-                  <button class="rw__tick" type="button" data-rw-tick="1" aria-current="false" aria-label="Modèle 2 : Skynomad SUV">
-                    <span class="rw__tick-bar"></span>
-                    <span class="rw__tick-label">02<span class="rw__tick-name">&nbsp;&nbsp;Skynomad SUV</span></span>
-                  </button>
-                  <button class="rw__tick" type="button" data-rw-tick="2" aria-current="false" aria-label="Modèle 3 : Changan UNI-V">
-                    <span class="rw__tick-bar"></span>
-                    <span class="rw__tick-label">03<span class="rw__tick-name">&nbsp;&nbsp;Changan UNI-V</span></span>
-                  </button>
-                  <button class="rw__tick" type="button" data-rw-tick="3" aria-current="false" aria-label="Modèle 4 : Landwind X7 2.0T">
-                    <span class="rw__tick-bar"></span>
-                    <span class="rw__tick-label">04<span class="rw__tick-name">&nbsp;&nbsp;Landwind X7 2.0T</span></span>
-                  </button>
-                  <button class="rw__tick" type="button" data-rw-tick="4" aria-current="false" aria-label="Modèle 5 : Mazda CX-5">
-                    <span class="rw__tick-bar"></span>
-                    <span class="rw__tick-label">05<span class="rw__tick-name">&nbsp;&nbsp;Mazda CX-5</span></span>
-                  </button>
-                  <button class="rw__tick" type="button" data-rw-tick="5" aria-current="false" aria-label="Modèle 6 : Jetour Traveller T2">
-                    <span class="rw__tick-bar"></span>
-                    <span class="rw__tick-label">06<span class="rw__tick-name">&nbsp;&nbsp;Jetour Traveller T2</span></span>
-                  </button>
-                </div>
-                <button class="rw__icon rw__auto" type="button" data-rw-auto aria-pressed="false" aria-label="Lecture automatique">
-                  <svg class="rw__auto-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M7 4.5v15l12.5-7.5z" />
-                  </svg>
-                  <svg class="rw__auto-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M6.5 4.5h3.5v15H6.5zM14 4.5h3.5v15H14z" />
-                  </svg>
-                </button>
-                <button class="rw__icon rw__next" type="button" data-rw-next aria-label="Modèle suivant">
-                  <svg width="26" height="14" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M1 7h24M19 1l6 6-6 6" />
-                  </svg>
-                </button>
-              </div>
-
-              <div class="rw__lb" data-rw-lb data-word="Modèle" role="region" aria-label="Inspecter le modèle" aria-hidden="true">
-                <div class="rw__lb-stage" data-rw-lb-stage></div>
-                <div class="rw__lb-top">
-                  <p class="rw__lb-cap">
-                    <span class="rw__lb-kicker" data-rw-lb-kicker></span>
-                    <span class="rw__lb-name" data-rw-lb-name></span>
-                  </p>
-                  <button class="rw__lb-close" type="button" data-rw-zoom-close aria-label="Fermer">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
-                      <path d="M5 5l14 14M19 5L5 19" />
-                    </svg>
-                  </button>
-                </div>
-                <p class="rw__lb-hint">Touchez un point pour configurer l’équipement</p>
-              </div>
+        <div class="hm-hero__stage">
+          <span class="hm-hero__ring" aria-hidden="true"></span>
+          <div class="hm-hero__slides">
+            <div class="hm-hero__slide is-on" data-hm-slide data-name="Toyota Camry SE Hybrid" data-spec="Berline · Blanc nacré" aria-hidden="false">
+              <img src="/src/assets/images/showroom-toyota-camry-se-hybrid.webp" alt="Toyota Camry SE Hybrid, berline blanc nacré" width="1200" height="760" fetchpriority="high" decoding="async" />
             </div>
-
-            <div class="rw__panel has-rule">
-              <div class="rw__panel-inner">
-                <div class="rw__panel-head">
-                  <h3 class="rw__panel-title">Dans cette configuration</h3>
-                  <span class="rw__label" data-rw-pieces>4 critères</span>
-                </div>
-
-                <!-- Modèle 0 : Toyota Camry SE Hybrid -->
-                <div class="rw__look-panel is-in" data-rw-panel="0">
-                  <div class="rw__mhead">
-                    <span class="rw__mhead-title">Toyota Camry SE Hybrid</span>
-                    <span class="rw__label">Berline · Blanc nacré</span>
-                  </div>
-                  <div class="rw__config-host" data-rw-config-host></div>
-                  <template data-rw-pieces-text>4 critères</template>
-                </div>
-
-                <!-- Modèle 1 : Skynomad SUV -->
-                <div class="rw__look-panel" data-rw-panel="1" hidden>
-                  <div class="rw__mhead">
-                    <span class="rw__mhead-title">Skynomad SUV</span>
-                    <span class="rw__label">Grand SUV · Gris anthracite</span>
-                  </div>
-                  <div class="rw__config-host" data-rw-config-host></div>
-                  <template data-rw-pieces-text>4 critères</template>
-                </div>
-
-                <!-- Modèle 2 : Changan UNI-V -->
-                <div class="rw__look-panel" data-rw-panel="2" hidden>
-                  <div class="rw__mhead">
-                    <span class="rw__mhead-title">Changan UNI-V</span>
-                    <span class="rw__label">Berline Fastback · Gris foncé</span>
-                  </div>
-                  <div class="rw__config-host" data-rw-config-host></div>
-                  <template data-rw-pieces-text>4 critères</template>
-                </div>
-
-                <!-- Modèle 3 : Landwind X7 2.0T -->
-                <div class="rw__look-panel" data-rw-panel="3" hidden>
-                  <div class="rw__mhead">
-                    <span class="rw__mhead-title">Landwind X7 2.0T</span>
-                    <span class="rw__label">SUV Compact · Or / Bronze métallisé</span>
-                  </div>
-                  <div class="rw__config-host" data-rw-config-host></div>
-                  <template data-rw-pieces-text>4 critères</template>
-                </div>
-
-                <!-- Modèle 4 : Mazda CX-5 -->
-                <div class="rw__look-panel" data-rw-panel="4" hidden>
-                  <div class="rw__mhead">
-                    <span class="rw__mhead-title">Mazda CX-5</span>
-                    <span class="rw__label">SUV · Noir profond</span>
-                  </div>
-                  <div class="rw__config-host" data-rw-config-host></div>
-                  <template data-rw-pieces-text>4 critères</template>
-                </div>
-
-                <!-- Modèle 5 : Jetour Traveller T2 -->
-                <div class="rw__look-panel" data-rw-panel="5" hidden>
-                  <div class="rw__mhead">
-                    <span class="rw__mhead-title">Jetour Traveller T2</span>
-                    <span class="rw__label">4x4 Tout-Terrain · Blanc &amp; Noir</span>
-                  </div>
-                  <div class="rw__config-host" data-rw-config-host></div>
-                  <template data-rw-pieces-text>4 critères</template>
-                </div>
-              </div>
+            <div class="hm-hero__slide" data-hm-slide data-name="Skynomad SUV" data-spec="Grand SUV · Gris anthracite" aria-hidden="true">
+              <img src="/src/assets/images/showroom-skynomad-suv.webp" alt="Skynomad SUV, grand SUV gris anthracite" width="1200" height="760" loading="lazy" decoding="async" />
+            </div>
+            <div class="hm-hero__slide" data-hm-slide data-name="Jetour Traveller T2" data-spec="4x4 Tout-Terrain · Blanc &amp; Noir" aria-hidden="true">
+              <img src="/src/assets/images/showroom-jetour-traveller-t2.webp" alt="Jetour Traveller T2, 4x4 tout-terrain blanc et noir" width="1200" height="760" loading="lazy" decoding="async" />
             </div>
           </div>
         </div>
-      </runway-section>
-    </main>
-    <section class="sy-section sy-section--tight sy-section--ivory" aria-label="À propos du showroom">
-      <div class="sy-wrap">
-        <p class="sy-note">Les véhicules sont réellement disponibles, configurez pour lancer une commande.</p>
-      </div>
-    </section>
-    <section id="a-propos-autosure" class="sy-section sy-about" aria-labelledby="about-title">
-      <div class="sy-wrap sy-about-inner">
-        <figure class="sy-about-media">
-          <img src="/src/assets/images/autosure-parc.jpg" alt="Parc automobile AUTO SÛRE SARL à la ZAD, Ouagadougou" width="1200" height="1450" />
-        </figure>
-        <div class="sy-about-content">
-          <span class="sy-eyebrow">À propos</span>
-          <h2 class="sy-h2" id="about-title">AUTO SÛRE SARL, roulez en confiance, vivez l’excellence.</h2>
-          <p class="sy-lead">Vous êtes à la recherche d’une voiture ? Chez AUTO SÛRE SARL à la ZAD (Ouagadougou), vous trouverez quelque chose de sûr.</p>
-          <p class="sy-about-text">Concessionnaire automobile de référence au Burkina Faso : véhicules neufs, d’occasion sélectionnés et commandes sur mesure depuis les États-Unis et l’international.</p>
-          <a class="sy-btn sy-btn--primary" href="https://wa.me/22676585760?text=Bonjour%20AUTO%20S%C3%9BRE%20SARL%2C%20je%20souhaite%20commander%20une%20voiture." target="_blank" rel="noopener noreferrer">Commandez une voiture</a>
+      </section>
+
+      <!-- ================================================== Réassurance -->
+      <div class="hm-ticker">
+        <div class="sy-wrap hm-ticker__inner">
+          <span class="hm-ticker__item"><b>Véhicules neufs</b> &amp; d’occasion</span>
+          <span class="hm-ticker__item"><b>Import</b> sur commande</span>
+          <span class="hm-ticker__item"><b>ZAD</b> · Ouagadougou</span>
+          <span class="hm-ticker__item"><b>Toujours</b> ouvert à votre service</span>
         </div>
       </div>
-    </section>
-    <section id="nous-trouver" class="sy-section sy-section--ivory" aria-labelledby="nous-trouver-title">
-      <div class="sy-wrap sy-location-layout">
-        <aside class="sy-location-brand" aria-label="AUTO SÛRE SARL">
-          <img class="sy-location-logo" src="/src/assets/images/autosure-logo-officiel.png" alt="Logo officiel AUTO SÛRE SARL — Roulez en confiance, vivez l’excellence" width="900" height="900" />
-        </aside>
-        <div class="sy-location-main">
-          <div class="sy-section-head sy-location-heading">
+
+      <!-- ==================================================== À propos -->
+      <section class="hm-about" aria-labelledby="about-title">
+        <div class="sy-wrap hm-about__grid">
+          <div>
+            <span class="sy-eyebrow">À propos</span>
+            <h2 class="hm-head__title" id="about-title">Plus qu’un concessionnaire, <span>un partenaire de confiance.</span></h2>
+            <p class="sy-lead" style="margin-top:20px">Vous êtes à la recherche d’une voiture ? Chez AUTO SÛRE SARL à la ZAD (Ouagadougou), vous trouverez quelque chose de sûr.</p>
+            <ul class="hm-about__list">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10" /></svg>
+                <span>Véhicules neufs et d’occasion rigoureusement sélectionnés.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10" /></svg>
+                <span>Commandes sur mesure depuis les États-Unis et l’international.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10" /></svg>
+                <span>Accompagnement complet, de la sélection à la remise des clés.</span>
+              </li>
+            </ul>
+            <div class="sy-actions">
+              <a class="sy-btn" href="a-propos.html">En savoir plus</a>
+            </div>
+          </div>
+
+          <figure class="hm-media">
+            <img src="/src/assets/images/autosure-parc.jpg" alt="Parc automobile AUTO SÛRE SARL à la ZAD, Ouagadougou" width="1200" height="1450" loading="lazy" decoding="async" />
+            <a class="hm-notch" href="a-propos.html" aria-label="Découvrir AUTO SÛRE SARL">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+            </a>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ==================================================== Services -->
+      <section class="hm-section" aria-labelledby="services-title">
+        <div class="sy-wrap">
+          <div class="hm-head">
             <div>
-              <span class="sy-eyebrow">Parc &amp; Contact</span>
-              <h2 class="sy-h2" id="nous-trouver-title">Nous trouver</h2>
+              <span class="sy-eyebrow">Ce que nous faisons</span>
+              <h2 class="hm-head__title" id="services-title">Nos <span>services.</span></h2>
             </div>
-            <p class="sy-lead">Situés à la ZAD, Ouagadougou, Burkina Faso · Toujours ouvert à votre service.</p>
+            <p class="hm-head__aside">De la première visite à la livraison, chaque étape est prise en charge par notre équipe.</p>
+            <a class="hm-head__link" href="services.html">Tous nos services<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
           </div>
-          <div class="sy-grid sy-grid--2 sy-location-grid">
-            <article class="sy-location">
-              <div class="sy-location-head">
-                <span class="sy-location-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12Z" /><circle cx="12" cy="9" r="2.5" /></svg>
-                </span>
-                <div>
-                  <h3>AUTO SÛRE SARL — ZAD Ouagadougou</h3>
-                  <span class="sy-location-tag">Toujours ouvert à votre service</span>
+
+          <div class="hm-svc-grid">
+            <a class="hm-svc" href="services.html">
+              <span class="hm-svc__num">01</span>
+              <span class="hm-svc__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+              <h3 class="hm-svc__title">Véhicules neufs</h3>
+              <p class="hm-svc__meta">Modèles récents, garantis et prêts à rouler.</p>
+            </a>
+            <a class="hm-svc" href="services.html">
+              <span class="hm-svc__num">02</span>
+              <span class="hm-svc__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+              <h3 class="hm-svc__title">Véhicules d’occasion</h3>
+              <p class="hm-svc__meta">Sélection contrôlée, historique vérifié.</p>
+            </a>
+            <a class="hm-svc" href="services.html">
+              <span class="hm-svc__num">03</span>
+              <span class="hm-svc__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+              <h3 class="hm-svc__title">Import sur commande</h3>
+              <p class="hm-svc__meta">États-Unis et international, suivi complet.</p>
+            </a>
+            <a class="hm-svc" href="services.html">
+              <span class="hm-svc__num">04</span>
+              <span class="hm-svc__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+              <h3 class="hm-svc__title">Accessoires automobiles</h3>
+              <p class="hm-svc__meta">Équipements et finitions sur demande.</p>
+            </a>
+            <a class="hm-svc" href="services.html">
+              <span class="hm-svc__num">05</span>
+              <span class="hm-svc__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+              <h3 class="hm-svc__title">Conseil &amp; accompagnement</h3>
+              <p class="hm-svc__meta">Le bon véhicule pour votre usage et budget.</p>
+            </a>
+            <a class="hm-svc" href="services.html">
+              <span class="hm-svc__num">06</span>
+              <span class="hm-svc__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+              <h3 class="hm-svc__title">Livraison &amp; remise des clés</h3>
+              <p class="hm-svc__meta">Ouagadougou et région, sans surprise.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================ Chiffres clés -->
+      <section class="hm-section hm-section--soft" aria-label="AUTO SÛRE SARL en chiffres">
+        <div class="sy-wrap">
+          <div class="hm-stats">
+            <div class="hm-stat">
+              <span class="hm-stat__value">18</span>
+              <span class="hm-stat__label">Véhicules au catalogue</span>
+            </div>
+            <div class="hm-stat">
+              <span class="hm-stat__value">12</span>
+              <span class="hm-stat__label">Marques représentées</span>
+            </div>
+            <div class="hm-stat">
+              <span class="hm-stat__value">2</span>
+              <span class="hm-stat__label">Pays d’approvisionnement</span>
+            </div>
+            <div class="hm-stat">
+              <span class="hm-stat__value">7j/7</span>
+              <span class="hm-stat__label">Toujours ouvert à votre service</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================= Sélection véhicules -->
+      <section class="hm-section" aria-labelledby="fleet-title">
+        <div class="sy-wrap">
+          <div class="hm-head">
+            <div>
+              <span class="sy-eyebrow">Sélection</span>
+              <h2 class="hm-head__title" id="fleet-title">Notre parc, <span>prêt à partir.</span></h2>
+            </div>
+            <p class="hm-head__aside">Chaque véhicule est disponible sur place ou sur commande. Le prix est communiqué sur demande.</p>
+            <div class="hm-rail__nav" data-hm-rail-nav>
+              <button class="hm-rail__btn" type="button" data-hm-rail-prev aria-label="Véhicules précédents">
+                <svg viewBox="0 0 26 14" aria-hidden="true"><path d="M25 7H1M7 1 1 7l6 6" /></svg>
+              </button>
+              <button class="hm-rail__btn" type="button" data-hm-rail-next aria-label="Véhicules suivants">
+                <svg viewBox="0 0 26 14" aria-hidden="true"><path d="M1 7h24M19 1l6 6-6 6" /></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="hm-rail" data-hm-rail>
+            <a class="hm-car" href="catalogue.html">
+              <div class="hm-car__media">
+                <img src="/src/assets/images/catalogue/autosure-honda-crv-2025.webp" alt="Honda CR-V 2025, SUV noir profond" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="hm-car__tag">Sur commande</span>
+              </div>
+              <div class="hm-car__panel">
+                <span class="hm-car__name">Honda CR-V 2025</span>
+                <p class="hm-car__specs">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z" /><path d="M8 7V4h8v3" /></svg>SUV</span>
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 4v16" /></svg>Noir profond</span>
+                </p>
+                <div class="hm-car__foot">
+                  <span class="hm-car__price">Prix sur demande<i>Neuf · 2025</i></span>
+                  <span class="hm-car__link">Détails</span>
                 </div>
               </div>
-              <p class="sy-location-service">ZAD, Ouagadougou, Burkina Faso · S/C 15 BP 130 Ouagadougou 03 · kaderzouon@gmail.com</p>
-              <div class="sy-location-actions">
-                <a class="sy-btn sy-btn--primary" href="https://wa.me/22676585760" target="_blank" rel="noopener noreferrer">WhatsApp · +226 76 58 57 60</a>
-                <a class="sy-btn sy-btn--ghost" href="tel:+22670858579">Appeler · +226 70 85 85 79</a>
+            </a>
+
+            <a class="hm-car" href="catalogue.html">
+              <div class="hm-car__media">
+                <img src="/src/assets/images/catalogue/autosure-kia-telluride.webp" alt="Kia Telluride, grand SUV 4x4 gris métallisé" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="hm-car__tag">Disponible</span>
               </div>
-            </article>
-            <article class="sy-location">
-              <div class="sy-location-head">
-                <span class="sy-location-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M3 15l1.5-5h15L21 15v2H3v-2Z" /><path d="M5 17v2h3v-2M16 17v2h3v-2" /><circle cx="7" cy="15" r="1" /><circle cx="17" cy="15" r="1" /></svg>
-                </span>
-                <div>
-                  <h3>Importation &amp; Sur commande</h3>
-                  <span class="sy-location-tag">Suivi USA &amp; Burkina Faso</span>
+              <div class="hm-car__panel">
+                <span class="hm-car__name">Kia Telluride</span>
+                <p class="hm-car__specs">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z" /><path d="M8 7V4h8v3" /></svg>Grand SUV / 4x4</span>
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 4v16" /></svg>Gris métallisé</span>
+                </p>
+                <div class="hm-car__foot">
+                  <span class="hm-car__price">Prix sur demande<i>7 places</i></span>
+                  <span class="hm-car__link">Détails</span>
                 </div>
               </div>
-              <p class="sy-location-service">Commandez le modèle de votre choix (ex. Honda CR-V 2025, SUV, berlines) avec un accompagnement complet jusqu’à la livraison.</p>
-              <div class="sy-location-actions">
-                <button class="sy-btn sy-btn--primary" type="button" data-quote-open data-subject="Commande sur mesure">Lancer une commande</button>
-                <a class="sy-btn sy-btn--ghost" href="tel:+16362526775">USA · +1 636-252-6775</a>
+            </a>
+
+            <a class="hm-car" href="catalogue.html">
+              <div class="hm-car__media">
+                <img src="/src/assets/images/catalogue/autosure-mercedes-classe-c.webp" alt="Mercedes-Benz Classe C, berline blanc pur" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="hm-car__tag">Disponible</span>
               </div>
-            </article>
+              <div class="hm-car__panel">
+                <span class="hm-car__name">Mercedes-Benz Classe C</span>
+                <p class="hm-car__specs">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z" /><path d="M8 7V4h8v3" /></svg>Berline</span>
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 4v16" /></svg>Blanc pur</span>
+                </p>
+                <div class="hm-car__foot">
+                  <span class="hm-car__price">Prix sur demande<i>Berline premium</i></span>
+                  <span class="hm-car__link">Détails</span>
+                </div>
+              </div>
+            </a>
+
+            <a class="hm-car" href="catalogue.html">
+              <div class="hm-car__media">
+                <img src="/src/assets/images/catalogue/toyota-camry-se-hybrid.webp" alt="Toyota Camry SE Hybrid, berline blanc nacré" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="hm-car__tag">Disponible</span>
+              </div>
+              <div class="hm-car__panel">
+                <span class="hm-car__name">Toyota Camry SE Hybrid</span>
+                <p class="hm-car__specs">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z" /><path d="M8 7V4h8v3" /></svg>Berline</span>
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 4v16" /></svg>Blanc nacré</span>
+                </p>
+                <div class="hm-car__foot">
+                  <span class="hm-car__price">Prix sur demande<i>Hybride</i></span>
+                  <span class="hm-car__link">Détails</span>
+                </div>
+              </div>
+            </a>
+
+            <a class="hm-car" href="catalogue.html">
+              <div class="hm-car__media">
+                <img src="/src/assets/images/catalogue/jetour-traveller-t2.webp" alt="Jetour Traveller T2, 4x4 tout-terrain blanc et noir" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="hm-car__tag">Disponible</span>
+              </div>
+              <div class="hm-car__panel">
+                <span class="hm-car__name">Jetour Traveller T2</span>
+                <p class="hm-car__specs">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z" /><path d="M8 7V4h8v3" /></svg>4x4 Tout-Terrain</span>
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 4v16" /></svg>Blanc &amp; Noir</span>
+                </p>
+                <div class="hm-car__foot">
+                  <span class="hm-car__price">Prix sur demande<i>4x4</i></span>
+                  <span class="hm-car__link">Détails</span>
+                </div>
+              </div>
+            </a>
+
+            <a class="hm-car" href="catalogue.html">
+              <div class="hm-car__media">
+                <img src="/src/assets/images/catalogue/mazda-cx-5.webp" alt="Mazda CX-5, SUV noir profond" width="1200" height="760" loading="lazy" decoding="async" />
+                <span class="hm-car__tag">Disponible</span>
+              </div>
+              <div class="hm-car__panel">
+                <span class="hm-car__name">Mazda CX-5</span>
+                <p class="hm-car__specs">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z" /><path d="M8 7V4h8v3" /></svg>SUV</span>
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 4v16" /></svg>Noir profond</span>
+                </p>
+                <div class="hm-car__foot">
+                  <span class="hm-car__price">Prix sur demande<i>SUV</i></span>
+                  <span class="hm-car__link">Détails</span>
+                </div>
+              </div>
+            </a>
           </div>
         </div>
-      </div>
-    </section>
-    <section id="mot-du-president" class="sy-section sy-institution" aria-labelledby="president-title">
-      <div class="sy-wrap sy-institution-inner">
-        <figure class="sy-portrait">
-          <img src="/src/assets/images/autosure-showroom.jpg" alt="Véhicule sélectionné sur le parc AUTO SÛRE SARL à la ZAD, Ouagadougou" width="900" height="1200" loading="lazy" />
-        </figure>
-        <div>
-          <span class="sy-eyebrow">Notre engagement</span>
-          <h2 class="sy-h2 sy-sr-only" id="president-title">Notre engagement</h2>
-          <blockquote class="sy-quote">« Vous êtes à la recherche d’une voiture ? Chez AUTO SÛRE SARL, vous trouverez quelque chose de sûr. Confiance assurée, service rapide, professionnalisme garanti, sécurité et qualité : nous vous accompagnons à chaque étape pour que vous rouliez en toute sérénité. »</blockquote>
-          <p class="sy-signature">AUTO SÛRE SARL<span>Roulez en confiance, vivez l’excellence · ZAD, Ouagadougou</span></p>
-        </div>
-      </div>
-    </section>
-    <section id="ils-nous-font-confiance" class="sy-section" aria-labelledby="confiance-title">
-      <div class="sy-wrap">
-        <div class="sy-section-head">
-          <div>
-            <span class="sy-eyebrow">Confiance</span>
-            <h2 class="sy-h2" id="confiance-title">Pourquoi choisir AUTO SÛRE SARL</h2>
-          </div>
-          <p class="sy-lead">La confiance, le professionnalisme et la qualité de service au cœur de chaque transaction.</p>
-        </div>
-        <div class="sy-grid sy-grid--3">
-          <article class="sy-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-3.4 7-9V5l-7-3-7 3v7c0 5.6 7 9 7 9Z" /><path d="m9 12 2 2 4-4" /></svg>
-            <div><h3>Confiance &amp; Qualité</h3><p>Des véhicules rigoureusement sélectionnés à la ZAD (Ouagadougou) pour votre sécurité et votre confort.</p></div>
-          </article>
-          <article class="sy-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z" /><path d="M8 7V4h8v3M3 12h18" /></svg>
-            <div><h3>Parc &amp; Sur commande</h3><p>Toyota, Honda, Kia, Mercedes-Benz, Lexus, Hyundai, Nissan… disponibles sur parc ou sur commande directe.</p></div>
-          </article>
-          <article class="sy-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V6a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z" /></svg>
-            <div><h3>Service rapide &amp; direct</h3><p>WhatsApp au +226 76 58 57 60, appel au +226 70 85 85 79 et ligne US au +1 636-252-6775.</p></div>
-          </article>
-        </div>
-        <div class="sy-actions">
-          <button class="sy-btn sy-btn--primary" type="button" data-quote-open data-subject="Demande d’information">Demander des informations</button>
-        </div>
-      </div>
-    </section>
-    <section id="marques-et-collections" class="sy-section" aria-labelledby="marques-title">
-      <div class="sy-wrap">
-        <div class="sy-section-head">
-          <div>
-            <span class="sy-eyebrow">Sélection</span>
-            <h2 class="sy-h2" id="marques-title">Nos marques et collections</h2>
-          </div>
-          <p class="sy-lead">Une sélection de marques représentées dans notre offre automobile.</p>
-        </div>
-        <h3 class="sy-h3">Collections</h3>
-        <div class="sy-brand-line" style="margin-top:16px">
-          <span class="sy-pill">Véhicules neufs</span>
-          <span class="sy-pill">Véhicules d’occasion</span>
-          <span class="sy-pill">Véhicules de luxe</span>
-          <span class="sy-pill">Accessoires automobiles</span>
-        </div>
-        <h3 class="sy-h3" style="margin-top:40px">Marques</h3>
-        <div class="sy-marquee" role="group" aria-label="Marques représentées">
-          <div class="sy-marquee__track">
-            <div class="sy-marquee__group">
-              <img src="/src/assets/images/brands/brand-audi.webp" alt="Audi" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-bmw.webp" alt="BMW" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-byd.webp" alt="BYD" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-changan.webp" alt="Changan" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-exeed.webp" alt="EXEED" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-honda.webp" alt="Honda" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-jetour.webp" alt="Jetour" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-land-rover.webp" alt="Land Rover" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-lexus.webp" alt="Lexus" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-mazda.webp" alt="Mazda" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-mercedes-benz.webp" alt="Mercedes-Benz" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-toyota.webp" alt="Toyota" width="140" height="40" />
+      </section>
+
+      <!-- ================================================== Catégories -->
+      <section class="hm-section hm-section--soft" aria-labelledby="types-title">
+        <div class="sy-wrap">
+          <div class="hm-head">
+            <div>
+              <span class="sy-eyebrow">Catégories</span>
+              <h2 class="hm-head__title" id="types-title">Choisissez <span>votre format.</span></h2>
             </div>
-            <div class="sy-marquee__group" aria-hidden="true">
-              <img src="/src/assets/images/brands/brand-audi.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-bmw.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-byd.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-changan.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-exeed.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-honda.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-jetour.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-land-rover.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-lexus.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-mazda.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-mercedes-benz.webp" alt="" width="140" height="40" />
-              <img src="/src/assets/images/brands/brand-toyota.webp" alt="" width="140" height="40" />
+            <p class="hm-head__aside">Tous nos véhicules, classés par carrosserie. Le catalogue se filtre en un clic.</p>
+            <div class="hm-rail__nav" data-hm-rail-nav>
+              <button class="hm-rail__btn" type="button" data-hm-rail-prev aria-label="Catégories précédentes">
+                <svg viewBox="0 0 26 14" aria-hidden="true"><path d="M25 7H1M7 1 1 7l6 6" /></svg>
+              </button>
+              <button class="hm-rail__btn" type="button" data-hm-rail-next aria-label="Catégories suivantes">
+                <svg viewBox="0 0 26 14" aria-hidden="true"><path d="M1 7h24M19 1l6 6-6 6" /></svg>
+              </button>
             </div>
           </div>
+
+          <div class="hm-rail" data-hm-rail>
+            <a class="hm-type" href="catalogue.html">
+              <img src="/src/assets/images/showroom-skynomad-suv.webp" alt="Catégorie SUV" width="1200" height="760" loading="lazy" decoding="async" />
+              <span class="hm-type__label">SUV<span class="hm-type__count">11 véhicules</span></span>
+              <span class="hm-notch" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg>
+              </span>
+            </a>
+            <a class="hm-type" href="catalogue.html">
+              <img src="/src/assets/images/showroom-toyota-camry-se-hybrid.webp" alt="Catégorie berline" width="1200" height="760" loading="lazy" decoding="async" />
+              <span class="hm-type__label">Berline<span class="hm-type__count">5 véhicules</span></span>
+              <span class="hm-notch" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg>
+              </span>
+            </a>
+            <a class="hm-type" href="catalogue.html">
+              <img src="/src/assets/images/showroom-changan-uni-v.webp" alt="Catégorie citadine" width="1200" height="760" loading="lazy" decoding="async" />
+              <span class="hm-type__label">Citadine<span class="hm-type__count">3 véhicules</span></span>
+              <span class="hm-notch" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg>
+              </span>
+            </a>
+            <a class="hm-type" href="catalogue.html">
+              <img src="/src/assets/images/showroom-jetour-traveller-t2.webp" alt="Catégorie 4x4" width="1200" height="760" loading="lazy" decoding="async" />
+              <span class="hm-type__label">4x4<span class="hm-type__count">3 véhicules</span></span>
+              <span class="hm-notch" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg>
+              </span>
+            </a>
+          </div>
         </div>
-        <p class="sy-note" style="margin-top:24px">Consultez le <a class="sy-link" href="showroom.html">Showroom</a> pour découvrir le configurateur.</p>
-      </div>
-    </section>
+      </section>
+
+      <!-- ===================================================== Étapes -->
+      <section class="hm-section" aria-labelledby="steps-title">
+        <div class="sy-wrap">
+          <div class="hm-head">
+            <div>
+              <span class="sy-eyebrow">Étapes</span>
+              <h2 class="hm-head__title" id="steps-title">Acheter, <span>en trois temps.</span></h2>
+            </div>
+            <p class="hm-head__aside">Aucun engagement avant votre validation. Tout se passe sur place ou sur WhatsApp.</p>
+          </div>
+
+          <div class="hm-steps">
+            <div class="hm-step">
+              <span class="hm-step__num">01<span>.</span></span>
+              <h3 class="hm-step__title">Choisissez votre véhicule</h3>
+              <p class="hm-step__text">Parcourez le catalogue, comparez les carrosseries et repérez le modèle qui vous correspond.</p>
+            </div>
+            <div class="hm-step">
+              <span class="hm-step__num">02<span>.</span></span>
+              <h3 class="hm-step__title">Contactez-nous</h3>
+              <p class="hm-step__text">Un conseiller confirme la disponibilité, le prix et les options directement avec vous.</p>
+            </div>
+            <div class="hm-step">
+              <span class="hm-step__num">03<span>.</span></span>
+              <h3 class="hm-step__title">Roulez en confiance</h3>
+              <p class="hm-step__text">Nous préparons le véhicule et organisons la remise des clés à la ZAD, Ouagadougou.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================= Engagement -->
+      <section id="mot-du-president" class="sy-section sy-institution" aria-labelledby="president-title">
+        <div class="sy-wrap sy-institution-inner">
+          <figure class="sy-portrait">
+            <img src="/src/assets/images/autosure-showroom.jpg" alt="Véhicule sélectionné sur le parc AUTO SÛRE SARL à la ZAD, Ouagadougou" width="900" height="1200" loading="lazy" />
+          </figure>
+          <div>
+            <span class="sy-eyebrow">Notre engagement</span>
+            <h2 class="sy-h2 sy-sr-only" id="president-title">Notre engagement</h2>
+            <blockquote class="sy-quote">« Vous êtes à la recherche d’une voiture ? Chez AUTO SÛRE SARL, vous trouverez quelque chose de sûr. Confiance assurée, service rapide, professionnalisme garanti, sécurité et qualité : nous vous accompagnons à chaque étape pour que vous rouliez en toute sérénité. »</blockquote>
+            <p class="sy-signature">AUTO SÛRE SARL<span>Roulez en confiance, vivez l’excellence · ZAD, Ouagadougou</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================== CTA finale -->
+      <section class="hm-cta" aria-labelledby="cta-title">
+        <div class="sy-wrap hm-cta__grid">
+          <div>
+            <span class="sy-eyebrow" style="color:rgba(255,255,255,.5)">Parlons de votre projet</span>
+            <h2 class="hm-cta__title" id="cta-title">Un véhicule en vue ?<br /><span>Nous vous répondons.</span></h2>
+            <p class="hm-cta__text">Prix, disponibilité, importation sur commande : écrivez-nous sur WhatsApp ou passez directement à la ZAD.</p>
+            <div class="hm-cta__actions">
+              <a class="sy-btn sy-btn--primary" href="https://wa.me/22676585760?text=Bonjour%20AUTO%20S%C3%9BRE%20SARL%2C%20je%20souhaite%20un%20renseignement." target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp</a>
+              <button class="sy-btn" type="button" data-quote-open data-subject="Demande de devis">Demander un devis</button>
+            </div>
+          </div>
+
+          <dl class="hm-cta__contacts">
+            <div class="hm-cta__contact">
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/22676585760" target="_blank" rel="noopener noreferrer">+226 76 58 57 60</a></dd>
+            </div>
+            <div class="hm-cta__contact">
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+22670858579">+226 70 85 85 79</a></dd>
+            </div>
+            <div class="hm-cta__contact">
+              <dt>Ligne USA</dt>
+              <dd><a href="tel:+16362526775">+1 636-252-6775</a></dd>
+            </div>
+            <div class="hm-cta__contact">
+              <dt>Adresse</dt>
+              <dd>ZAD, Ouagadougou</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
     <footer class="sy-footer" id="contact">
       <div class="sy-wrap">
         <div class="sy-footer-grid">
@@ -751,7 +484,7 @@
               <li><a href="catalogue.html">Catalogue</a></li>
               <li><a href="services.html">Services</a></li>
               <li><a href="a-propos.html">À propos</a></li>
-              <li><a href="index.html#nous-trouver">Nous trouver</a></li>
+              <li><a href="index.html#contact">Nous trouver</a></li>
             </ul>
           </div>
           <div>
@@ -775,6 +508,7 @@
         </div>
       </div>
     </footer>
+
     <dialog id="quote-dialog" class="sy-dialog" aria-labelledby="quote-dialog-title">
       <form id="quote-form" class="sy-dialog-inner" novalidate>
         <div class="sy-dialog-head">
@@ -811,21 +545,10 @@
         <p class="sy-form-note">Champs obligatoires : nom et téléphone. Aucune demande n’est envoyée depuis cette page sans votre validation dans WhatsApp.</p>
       </form>
     </dialog>
+
     <div id="sy-status" class="sy-status" role="status" aria-live="polite"></div>
-<dialog id="bag-dialog">
-      <div class="bag-heading">
-        <h2>Votre sélection</h2>
-        <button id="close-bag" type="button" aria-label="Fermer votre sélection">×</button>
-      </div>
-      <p class="bag-note">Sélection locale de configuration. Aucun paiement ni commande n’est effectué ici.</p>
-      <div id="bag-items"></div>
-      <p id="bag-total"></p>
-      <button id="export-bag" type="button">Télécharger la fiche de configuration</button>
-    </dialog>
 
-    <div id="bag-status" role="status" aria-live="polite"></div>
-
-        <script type="module" src="/src/site.js"></script>
-    <script type="module" src="/src/main.ts"></script>
+    <script type="module" src="/src/site.js"></script>
+    <script type="module" src="/src/home.js"></script>
   </body>
 </html>

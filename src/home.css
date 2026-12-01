@@ -1,0 +1,1097 @@
+/* ==========================================================================
+   AUTO SÛRE SARL — Page d'accueil éditoriale.
+   Structure héritée du template Renax (héro plein écran, cartes à encoche,
+   carrousels, étapes numérotées) mais rendue avec le design system Auto Sûre :
+   Plus Jakarta Sans, blanc, #151413, #66625C, #C8C8C8, #DFDFDF,
+   accent bleu #0B2FC9, accent rouge #DC1414, rayons à 0.
+   ========================================================================== */
+
+/* --------------------------------------------------------------- Héro */
+
+.hm-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: 0;
+  min-height: min(760px, calc(100vh - 88px));
+  padding: 0 0 0 max(40px, calc((100vw - 1360px) / 2 + 40px));
+  border-bottom: 1px solid var(--sy-line);
+  background: var(--sy-surface);
+  overflow: hidden;
+}
+
+.hm-hero__copy {
+  position: relative;
+  z-index: 3;
+  padding: 72px 0 96px;
+  max-width: 560px;
+}
+
+.hm-hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 24px;
+  color: var(--sy-muted);
+  font: 500 10px var(--sy-font);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.hm-hero__eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--sy-red);
+  flex: 0 0 auto;
+}
+
+.hm-hero__title {
+  margin: 0;
+  color: var(--sy-ink);
+  font-family: var(--sy-font);
+  font-size: clamp(42px, 5.4vw, 74px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+.hm-hero__title em {
+  font-style: normal;
+  color: var(--sy-muted);
+}
+
+.hm-hero__model {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+  margin: 28px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--sy-line);
+  max-width: 460px;
+}
+
+.hm-hero__model-name {
+  color: var(--sy-ink);
+  font: 500 15px var(--sy-font);
+  letter-spacing: -0.01em;
+}
+
+.hm-hero__model-spec {
+  color: var(--sy-muted);
+  font: 400 12px var(--sy-font);
+}
+
+.hm-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+/* Scène : la voiture sur un fond clair, cerclée d'un filet. */
+.hm-hero__stage {
+  position: relative;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  padding: 48px max(56px, calc((100vw - 1360px) / 2 + 40px)) 48px 24px;
+  border-left: 1px solid var(--sy-line);
+}
+
+.hm-hero__ring {
+  position: absolute;
+  width: min(74%, 520px);
+  aspect-ratio: 1;
+  border: 1px solid var(--sy-line);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hm-hero__slides {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  aspect-ratio: 1200 / 760;
+  z-index: 2;
+}
+
+.hm-hero__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateY(10px) scale(0.99);
+  transition: opacity 620ms ease, transform 720ms ease;
+  pointer-events: none;
+}
+
+.hm-hero__slide.is-on {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.hm-hero__slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hm-hero__dots {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-top: 40px;
+}
+
+.hm-hero__dot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px 10px 0;
+  border: 0;
+  background: none;
+  color: var(--sy-muted);
+  font: 500 10px var(--sy-font);
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  transition: color var(--sy-fast);
+}
+
+.hm-hero__dot::before {
+  content: "";
+  width: 26px;
+  height: 2px;
+  background: var(--sy-line);
+  transition: background-color var(--sy-fast), width var(--sy-fast);
+}
+
+.hm-hero__dot[aria-current="true"] {
+  color: var(--sy-ink);
+}
+
+.hm-hero__dot[aria-current="true"]::before {
+  width: 40px;
+  background: var(--sy-red);
+}
+
+.hm-hero__dot:hover {
+  color: var(--sy-ink);
+}
+
+/* ------------------------------------------------- Bandeau de réassurance */
+
+.hm-ticker {
+  border-bottom: 1px solid var(--sy-line);
+  background: var(--sy-surface);
+}
+
+.hm-ticker__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+}
+
+.hm-ticker__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 28px 20px 0;
+  margin-right: 28px;
+  border-right: 1px solid var(--sy-line);
+  color: var(--sy-muted);
+  font: 400 11px var(--sy-font);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hm-ticker__item:last-child {
+  border-right: 0;
+  margin-right: 0;
+}
+
+.hm-ticker__item b {
+  color: var(--sy-ink);
+  font-weight: 500;
+}
+
+/* -------------------------------------------------------------- À propos */
+
+.hm-about {
+  padding: 104px 0;
+  border-bottom: 1px solid var(--sy-line);
+}
+
+.hm-about__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.86fr);
+  align-items: center;
+  gap: 72px;
+}
+
+.hm-about__list {
+  display: grid;
+  gap: 12px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hm-about__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--sy-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.hm-about__list svg {
+  width: 15px;
+  height: 15px;
+  margin-top: 3px;
+  flex: 0 0 auto;
+  stroke: var(--sy-ink);
+  fill: none;
+  stroke-width: 1.6;
+}
+
+/* Média + encoche signature */
+.hm-media {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  background: var(--sy-soft);
+}
+
+/* Le portrait du parc : cadré sur le véhicule, pas sur le décor. */
+.sy-home .sy-portrait img {
+  object-position: 50% 68%;
+}
+
+.hm-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 4 / 5;
+}
+
+.hm-notch {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  border: 0;
+  border-radius: 0 42px 0 0;
+  background: var(--sy-ink);
+  color: #fff;
+  font: 400 12px var(--sy-font);
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--sy-fast);
+}
+
+.hm-notch:hover {
+  background: var(--sy-red);
+}
+
+.hm-notch svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ------------------------------------------------------- Blocs éditoriaux */
+
+.hm-section {
+  padding: 104px 0;
+  border-bottom: 1px solid var(--sy-line);
+}
+
+.hm-section--soft {
+  background: #fafaf9;
+}
+
+.hm-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 24px 40px;
+  margin-bottom: 44px;
+}
+
+.hm-head__title {
+  margin: 0;
+  color: var(--sy-ink);
+  font-family: var(--sy-font);
+  font-size: clamp(30px, 3.4vw, 44px);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  max-width: 18ch;
+}
+
+.hm-head__title span {
+  color: var(--sy-muted);
+}
+
+.hm-head__aside {
+  max-width: 34ch;
+  margin: 0 0 6px auto;
+  color: var(--sy-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+/* Rail horizontal partagé */
+.hm-rail {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: 4px;
+}
+
+.hm-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.hm-rail > * {
+  scroll-snap-align: start;
+  flex: 0 0 320px;
+}
+
+/* Sur grand écran, les quatre cartes tiennent : grille alignée plutôt que
+   carrousel tronqué. Le rail redevient glissant sous 1080 px. */
+@media (min-width: 1081px) {
+  .hm-rail > * {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+.hm-rail__nav.is-idle {
+  display: none;
+}
+
+.hm-rail__nav {
+  display: flex;
+  gap: 8px;
+}
+
+.hm-rail__btn {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid var(--sy-line);
+  border-radius: var(--sy-radius);
+  background: var(--sy-surface);
+  color: var(--sy-ink);
+  cursor: pointer;
+  transition: border-color var(--sy-fast), background-color var(--sy-fast);
+}
+
+.hm-rail__btn:hover {
+  border-color: var(--sy-ink);
+}
+
+.hm-rail__btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.hm-rail__btn svg {
+  width: 20px;
+  height: 12px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* -------------------------------------------------------------- Services */
+
+.hm-svc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--sy-line);
+  border-left: 1px solid var(--sy-line);
+}
+
+.hm-svc {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 238px;
+  padding: 26px 26px 30px;
+  border-right: 1px solid var(--sy-line);
+  border-bottom: 1px solid var(--sy-line);
+  background: var(--sy-surface);
+  color: var(--sy-ink);
+  text-decoration: none;
+  transition: background-color 340ms ease, color 340ms ease;
+}
+
+.hm-svc:hover,
+.hm-svc:focus-visible {
+  background: var(--sy-ink);
+  color: #fff;
+}
+
+.hm-svc__num {
+  color: var(--sy-muted);
+  font: 500 10px var(--sy-font);
+  letter-spacing: 0.16em;
+  transition: color 340ms ease;
+}
+
+.hm-svc:hover .hm-svc__num {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.hm-svc__title {
+  margin: auto 0 0;
+  padding-top: 56px;
+  color: inherit;
+  font: 500 17px var(--sy-font);
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.hm-svc__meta {
+  margin: 8px 0 0;
+  max-width: 28ch;
+  color: var(--sy-muted);
+  font-size: 12px;
+  line-height: 1.6;
+  transition: color 340ms ease;
+}
+
+.hm-svc:hover .hm-svc__meta {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.hm-svc__go {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--sy-line);
+  border-radius: 0 18px 0 0;
+  transition: background-color 340ms ease, border-color 340ms ease, color 340ms ease;
+}
+
+.hm-svc:hover .hm-svc__go {
+  background: var(--sy-red);
+  border-color: var(--sy-red);
+  color: #fff;
+}
+
+.hm-svc__go svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Lien de section, à la place des flèches de carrousel. */
+.hm-head__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--sy-line);
+  color: var(--sy-ink);
+  font: 500 10px var(--sy-font);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: border-color var(--sy-fast), color var(--sy-fast);
+}
+
+.hm-head__link svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform var(--sy-fast);
+}
+
+.hm-head__link:hover {
+  border-color: var(--sy-red);
+  color: var(--sy-red);
+}
+
+.hm-head__link:hover svg {
+  transform: translateX(3px);
+}
+
+/* ---------------------------------------------------------- Chiffres clés */
+
+.hm-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--sy-line);
+}
+
+.hm-stat {
+  padding: 40px 32px;
+  border-right: 1px solid var(--sy-line);
+}
+
+.hm-stat:first-child {
+  padding-left: 0;
+}
+
+.hm-stat:last-child {
+  border-right: 0;
+}
+
+.hm-stat__value {
+  display: block;
+  color: var(--sy-ink);
+  font-family: var(--sy-font);
+  font-size: clamp(32px, 3.6vw, 46px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.hm-stat__label {
+  display: block;
+  margin-top: 12px;
+  color: var(--sy-muted);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+/* ------------------------------------------------------- Cartes véhicules */
+
+.hm-car {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+/* Les panneaux s'étirent ensemble : les cartes finissent sur la même ligne. */
+.hm-car__panel {
+  flex: 1 1 auto;
+}
+
+.hm-car__media {
+  position: relative;
+  overflow: hidden;
+  background: var(--sy-surface);
+  border: 1px solid var(--sy-line);
+  aspect-ratio: 4 / 3;
+}
+
+.hm-car__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1);
+  transition: transform 640ms ease;
+}
+
+.hm-car:hover .hm-car__media img {
+  transform: scale(1.04);
+}
+
+.hm-car__tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 6px 10px;
+  background: var(--sy-surface);
+  color: var(--sy-ink);
+  font: 500 9px var(--sy-font);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hm-car__panel {
+  position: relative;
+  z-index: 2;
+  margin: -52px 14px 0;
+  padding: 18px 16px;
+  background: var(--sy-ink);
+  color: #fff;
+  transition: transform 320ms ease;
+}
+
+.hm-car:hover .hm-car__panel {
+  transform: translateY(-4px);
+}
+
+.hm-car__name {
+  display: block;
+  color: #fff;
+  font: 500 16px var(--sy-font);
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.hm-car__specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 10px 0 0;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.hm-car__specs span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hm-car__specs svg {
+  width: 12px;
+  height: 12px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.hm-car__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 12px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.hm-car__price {
+  color: #fff;
+  font: 500 12px var(--sy-font);
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+}
+
+.hm-car__price i {
+  display: block;
+  margin-top: 2px;
+  color: rgba(255, 255, 255, 0.55);
+  font: 400 10px var(--sy-font);
+  font-style: normal;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.hm-car__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+  font: 500 11px var(--sy-font);
+  white-space: nowrap;
+  transition: background-color var(--sy-fast), border-color var(--sy-fast), color var(--sy-fast);
+}
+
+.hm-car:hover .hm-car__link {
+  background: #fff;
+  border-color: #fff;
+  color: var(--sy-ink);
+}
+
+/* ------------------------------------------------------------ Catégories */
+
+.hm-type {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--sy-line);
+  background: var(--sy-surface);
+  text-decoration: none;
+}
+
+.hm-type img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transform: scale(1);
+  transition: transform 620ms ease;
+}
+
+.hm-type:hover img {
+  transform: scale(1.05);
+}
+
+.hm-type__label {
+  position: relative;
+  display: block;
+  min-height: 76px;
+  padding: 16px 16px 16px 92px;
+  border-top: 1px solid var(--sy-line);
+  color: var(--sy-ink);
+  font: 500 14px var(--sy-font);
+  letter-spacing: -0.01em;
+}
+
+.hm-type__count {
+  display: block;
+  margin-top: 4px;
+  color: var(--sy-muted);
+  font: 400 10px var(--sy-font);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hm-type .hm-notch {
+  width: 76px;
+  height: 76px;
+  border-radius: 0 38px 0 0;
+}
+
+/* --------------------------------------------------------------- Étapes */
+
+.hm-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--sy-line);
+}
+
+.hm-step {
+  position: relative;
+  padding: 36px 40px;
+  border-right: 1px solid var(--sy-line);
+}
+
+.hm-step:first-child {
+  padding-left: 0;
+}
+
+.hm-step:last-child {
+  padding-right: 0;
+}
+
+.hm-step:last-child {
+  border-right: 0;
+}
+
+.hm-step__num {
+  display: block;
+  margin-bottom: 20px;
+  color: var(--sy-ink);
+  font-family: var(--sy-font);
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.hm-step__num span {
+  color: var(--sy-line);
+}
+
+.hm-step__title {
+  margin: 0 0 8px;
+  color: var(--sy-ink);
+  font: 500 15px var(--sy-font);
+  letter-spacing: -0.01em;
+}
+
+.hm-step__text {
+  margin: 0;
+  max-width: 30ch;
+  color: var(--sy-muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+/* ----------------------------------------------------------- CTA finale */
+
+.hm-cta {
+  padding: 88px 0 96px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  background: var(--sy-ink);
+  color: #fff;
+}
+
+.hm-cta__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.hm-cta__title {
+  margin: 0;
+  color: #fff;
+  font-family: var(--sy-font);
+  font-size: clamp(30px, 3.6vw, 46px);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+}
+
+.hm-cta__title span {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.hm-cta__text {
+  max-width: 42ch;
+  margin: 20px 0 0;
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.hm-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.hm-cta .sy-btn {
+  border-color: rgba(255, 255, 255, 0.42);
+  color: #fff;
+}
+
+.hm-cta .sy-btn:hover {
+  background: #fff;
+  border-color: #fff;
+  color: var(--sy-ink);
+}
+
+.hm-cta .sy-btn--primary {
+  background: var(--sy-red);
+  border-color: var(--sy-red);
+  color: #fff;
+}
+
+.hm-cta .sy-btn--primary:hover {
+  background: var(--sy-red-hover);
+  border-color: var(--sy-red-hover);
+  color: #fff;
+}
+
+.hm-cta__contacts {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hm-cta__contact {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  text-decoration: none;
+}
+
+.hm-cta__contact dt {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hm-cta__contact dd {
+  margin: 0;
+  color: #fff;
+  font: 500 13px var(--sy-font);
+  text-align: right;
+}
+
+a.hm-cta__contact:hover dd,
+.hm-cta__contact dd a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ---------------------------------------------------------- Responsive */
+
+@media (max-width: 1080px) {
+  .hm-hero {
+    grid-template-columns: 1fr;
+    padding: 0 0 0 32px;
+    min-height: 0;
+  }
+
+  .hm-hero__copy {
+    padding: 56px 32px 40px 0;
+    max-width: none;
+  }
+
+  .hm-hero__stage {
+    border-left: 0;
+    border-top: 1px solid var(--sy-line);
+    padding: 32px 32px 56px 0;
+  }
+
+  .hm-hero__ring {
+    display: none;
+  }
+
+  .hm-about__grid,
+  .hm-cta__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hm-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hm-svc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hm-stat:nth-child(2n) {
+    border-right: 0;
+    padding-right: 0;
+  }
+
+  .hm-stat:nth-child(2n + 1) {
+    padding-left: 0;
+  }
+
+  .hm-stat:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--sy-line);
+  }
+
+  .hm-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .hm-step {
+    border-right: 0;
+    border-bottom: 1px solid var(--sy-line);
+    padding: 28px 0;
+  }
+
+  .hm-step:last-child {
+    border-bottom: 0;
+  }
+
+  .hm-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .hm-head__aside {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .hm-hero {
+    padding-left: 20px;
+  }
+
+  .hm-hero__copy {
+    padding-right: 20px;
+  }
+
+  .hm-hero__stage {
+    padding-right: 20px;
+  }
+
+  .hm-about,
+  .hm-section,
+  .hm-cta {
+    padding: 64px 0;
+  }
+
+  .hm-rail > * {
+    flex: 0 0 82vw;
+  }
+
+  .hm-ticker__item {
+    padding: 14px 18px 14px 0;
+    margin-right: 18px;
+    font-size: 10px;
+  }
+
+  .hm-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hm-svc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Une carte par vue sur petit écran, pour laisser respirer le panneau. */
+  .hm-rail > * {
+    flex: 0 0 86vw;
+  }
+
+  .hm-svc {
+    min-height: 0;
+  }
+
+  .hm-svc__title {
+    padding-top: 44px;
+  }
+
+  .hm-stat {
+    border-right: 0;
+    border-bottom: 1px solid var(--sy-line);
+    padding: 24px 0;
+  }
+
+  .hm-stat:nth-child(2n) {
+    padding-right: 0;
+  }
+
+  .hm-stat:last-child {
+    border-bottom: 0;
+  }
+
+  .hm-cta__contact {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .hm-cta__contact dd {
+    text-align: left;
+  }
+}
