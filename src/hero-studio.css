@@ -63,6 +63,12 @@
   color: #151413;
 }
 
+/* Le badge porte sa propre médaille claire : on ne rajoute ni fond ni anneau,
+   et on lui donne un peu plus d'ampleur sur le bandeau sombre. */
+.sy-home .site-header .brand img {
+  height: 62px;
+}
+
 .hm-hero__inner {
   display: flex;
   flex-direction: column;
