@@ -274,6 +274,32 @@
   object-position: 50% 68%;
 }
 
+/* Variante logo : le carré du logo dans un cadre à encoche.
+   Le cadre fait la hauteur du carré + la tab ; l'image est calée en haut
+   à une largeur fixe, donc jamais rognée. */
+.hm-media--logo {
+  display: block;
+  width: min(100%, 460px);
+  margin-left: auto;
+  padding-bottom: 88px;
+  border: 1px solid var(--sy-line);
+  background: var(--sy-surface);
+}
+
+/* content-box : le padding intérieur ne rogne pas le logo. */
+
+/* Piste unique : dans une grille en deux colonnes, une largeur en % se
+   résout sur la piste (ou pire, en min-content) et rogne le logo. */
+.hm-media--logo img {
+  display: block;
+  width: min(calc(100% - 80px), 380px) !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  margin: 24px auto !important;
+  padding: 0 !important;
+  object-fit: contain;
+}
+
 .hm-media img {
   display: block;
   width: 100%;
