@@ -16,6 +16,12 @@ function status(message) {
 
 /* ------------------------------------------------------- Filtres catalogue */
 
+const FOLD = (value) =>
+  String(value || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+
 function initCatalogueFilters() {
   const filters = Array.from(document.querySelectorAll('.sy-filter[data-filter]'));
   const cards = Array.from(document.querySelectorAll('.sy-card'));
@@ -23,8 +29,36 @@ function initCatalogueFilters() {
 
   const countEl = document.getElementById('catalogue-count');
   const reset = document.querySelector('[data-filter-reset]');
+  const notice = document.querySelector('[data-catalogue-notice]');
 
-  const apply = (value) => {
+  let current = 'all';
+
+  // Le héro de l'accueil transmet ses critères dans l'URL du catalogue.
+  const params = new URLSearchParams(window.location.search);
+  const wants = {
+    q: FOLD(params.get('q')),
+    type: (params.get('type') || '').toLowerCase(),
+    marque: (params.get('marque') || '').toLowerCase(),
+    couleur: (params.get('couleur') || '').toLowerCase(),
+  };
+  const hasQuery = Boolean(wants.q || wants.marque || wants.couleur);
+
+  if (wants.type && filters.some((btn) => btn.dataset.filter === wants.type)) {
+    current = wants.type;
+  }
+
+  const COLORS = ['blanc', 'noir', 'gris', 'rouge'];
+
+  const matchesColour = (card, wanted) => {
+    if (!wanted) return true;
+    const colour = FOLD(card.dataset.color);
+    if (wanted === 'autre') return !COLORS.some((c) => colour.includes(c));
+    return colour.includes(wanted);
+  };
+
+  const apply = (value, respectQuery = true) => {
+    current = value;
+
     filters.forEach((btn) => {
       btn.setAttribute('aria-pressed', String(btn.dataset.filter === value));
     });
@@ -32,13 +66,26 @@ function initCatalogueFilters() {
     let visible = 0;
     cards.forEach((card) => {
       const cats = (card.dataset.cat || '').split(/\s+/);
-      const show = value === 'all' || cats.includes(value);
+      const haystack = FOLD(
+        [card.dataset.vehicle, card.dataset.body, card.dataset.color].join(' ')
+      );
+
+      const okFilter = value === 'all' || cats.includes(value);
+      const okText = !respectQuery || !wants.q || haystack.includes(wants.q);
+      const okBrand = !respectQuery || !wants.marque || haystack.includes(wants.marque);
+      const okColour = !respectQuery || matchesColour(card, wants.couleur);
+
+      const show = okFilter && okText && okBrand && okColour;
       card.hidden = !show;
       if (show) visible += 1;
     });
 
     if (countEl) {
       countEl.textContent = `${visible} véhicule${visible > 1 ? 's' : ''} publié${visible > 1 ? 's' : ''}`;
+    }
+
+    if (notice) {
+      notice.hidden = visible > 0;
     }
   };
 
@@ -48,12 +95,28 @@ function initCatalogueFilters() {
 
   if (reset) {
     reset.addEventListener('click', () => {
-      apply('all');
+      apply('all', false);
       status('Filtres réinitialisés.');
     });
   }
 
-  apply('all');
+  apply(current);
+
+  // Une recherche depuis l'accueil mérite un mot d'explication.
+  if (notice && hasQuery) {
+    const parts = [];
+    if (wants.q) parts.push(`« ${params.get('q')} »`);
+    if (wants.marque) parts.push(params.get('marque'));
+    if (wants.couleur) parts.push(`couleur ${params.get('couleur')}`);
+    const label = parts.join(' · ');
+    const found = cards.filter((card) => !card.hidden).length;
+    notice.hidden = found > 0;
+    notice.textContent =
+      found > 0
+        ? `${found} véhicule${found > 1 ? 's' : ''} correspond${found > 1 ? 'ent' : ''} à votre recherche ${label}.`
+        : `Aucun véhicule ne correspond à ${label}. Élargissez les critères ou contactez-nous : nous importons sur commande.`;
+    notice.dataset.variant = found > 0 ? 'info' : 'empty';
+  }
 }
 
 /* -------------------------------------------------- Fiche véhicule (pop-up) */

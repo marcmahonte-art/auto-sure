@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
     <link rel="stylesheet" href="/src/runway.css" />
     <link rel="stylesheet" href="/src/sections.css" />
+    <link rel="stylesheet" href="/src/hero-studio.css" />
     <link rel="stylesheet" href="/src/home.css" />
   </head>
   <body class="sy-body sy-home">
@@ -44,39 +45,102 @@
 
     <main id="contenu">
       <!-- ============================================================ Héro -->
-      <section class="hm-hero" data-hm-hero tabindex="0" role="region" aria-label="Véhicules à la une — utilisez les flèches pour changer de modèle">
-        <div class="hm-hero__copy">
-          <p class="hm-hero__eyebrow">AUTO SÛRE SARL · ZAD, Ouagadougou</p>
-          <h2 class="hm-hero__title">Roulez en<br />confiance.</h2>
+      <section class="hm-hero" aria-labelledby="hero-title">
+        <div class="sy-wrap hm-hero__inner">
+          <p class="hm-hero__eyebrow">Achat &amp; import · 18 véhicules au catalogue</p>
+          <h2 class="hm-hero__title" id="hero-title">
+            <span>Roulez en <em>confiance</em>,</span>
+            <span>chaque jour.</span>
+          </h2>
 
-          <p class="hm-hero__model">
-            <span class="hm-hero__model-name" data-hm-model-name>Toyota Camry SE Hybrid</span>
-            <span class="hm-hero__model-spec" data-hm-model-spec>Berline · Blanc nacré</span>
-          </p>
-
-          <div class="hm-hero__actions">
-            <a class="sy-btn sy-btn--primary" href="showroom.html">Configurer ce véhicule</a>
-            <a class="sy-btn" href="catalogue.html">Explorer le parc</a>
+          <div class="hm-hero__stage">
+            <div class="hm-hero__frame" data-hm-frame>
+              <img
+                class="hm-hero__car"
+                src="/src/assets/images/hero/studio-uni-v.webp"
+                alt="Changan UNI-V noire, jantes noires et étriers rouges, vue trois-quarts avant"
+                width="1679"
+                height="726"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
           </div>
 
-          <div class="hm-hero__dots" role="group" aria-label="Choisir le véhicule affiché">
-            <button class="hm-hero__dot" type="button" data-hm-dot aria-current="true" aria-label="Modèle 1 : Toyota Camry SE Hybrid">01</button>
-            <button class="hm-hero__dot" type="button" data-hm-dot aria-current="false" aria-label="Modèle 2 : Skynomad SUV">02</button>
-            <button class="hm-hero__dot" type="button" data-hm-dot aria-current="false" aria-label="Modèle 3 : Jetour Traveller T2">03</button>
-          </div>
-        </div>
+          <div class="hm-hero__search">
+            <div class="hm-search__modes" role="group" aria-label="Type de demande">
+              <button class="hm-search__mode is-active" type="button" data-hm-mode="acheter" aria-pressed="true">Acheter</button>
+              <a class="hm-search__mode" href="services.html#import">Commander</a>
+              <a class="hm-search__mode" href="services.html">Exporter</a>
+            </div>
 
-        <div class="hm-hero__stage">
-          <span class="hm-hero__ring" aria-hidden="true"></span>
-          <div class="hm-hero__slides">
-            <div class="hm-hero__slide is-on" data-hm-slide data-name="Toyota Camry SE Hybrid" data-spec="Berline · Blanc nacré" aria-hidden="false">
-              <img src="/src/assets/images/showroom-toyota-camry-se-hybrid.webp" alt="Toyota Camry SE Hybrid, berline blanc nacré" width="1200" height="760" fetchpriority="high" decoding="async" />
+            <form class="hm-search__form" data-hm-search role="search" action="catalogue.html" method="get" aria-label="Rechercher un véhicule">
+              <div class="hm-search__field">
+                <label for="hm-q">Quel véhicule ?</label>
+                <input id="hm-q" type="search" name="q" placeholder="Toyota, SUV, Camry…" autocomplete="off" />
+              </div>
+              <div class="hm-search__field">
+                <label for="hm-type">Carrosserie</label>
+                <select id="hm-type" name="type">
+                  <option value="">Toutes</option>
+                  <option value="berline">Berline</option>
+                  <option value="suv">SUV</option>
+                  <option value="4x4">4x4 &amp; Pick-up</option>
+                  <option value="citadine">Citadine</option>
+                </select>
+              </div>
+              <div class="hm-search__field">
+                <label for="hm-brand">Marque</label>
+                <select id="hm-brand" name="marque">
+                  <option value="">Toutes</option>
+                  <option value="toyota">Toyota</option>
+                  <option value="mercedes">Mercedes-Benz</option>
+                  <option value="mazda">Mazda</option>
+                  <option value="landwind">Landwind</option>
+                  <option value="kia">Kia</option>
+                  <option value="honda">Honda</option>
+                  <option value="changan">Changan</option>
+                  <option value="jetour">Jetour</option>
+                  <option value="skynomad">Skynomad</option>
+                  <option value="zotye">Zotye</option>
+                </select>
+              </div>
+              <div class="hm-search__field">
+                <label for="hm-color">Couleur</label>
+                <select id="hm-color" name="couleur">
+                  <option value="">Toutes</option>
+                  <option value="blanc">Blanc</option>
+                  <option value="noir">Noir</option>
+                  <option value="gris">Gris</option>
+                  <option value="rouge">Rouge</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+              <button class="hm-search__submit" type="submit">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+                Rechercher
+              </button>
+            </form>
+
+            <p class="hm-search__note" data-hm-search-note hidden></p>
+          </div>
+
+          <div class="hm-hero__stats">
+            <div class="hm-hero__stat">
+              <b>18</b>
+              <span>Véhicules au catalogue</span>
             </div>
-            <div class="hm-hero__slide" data-hm-slide data-name="Skynomad SUV" data-spec="Grand SUV · Gris anthracite" aria-hidden="true">
-              <img src="/src/assets/images/showroom-skynomad-suv.webp" alt="Skynomad SUV, grand SUV gris anthracite" width="1200" height="760" loading="lazy" decoding="async" />
+            <div class="hm-hero__stat">
+              <b>12</b>
+              <span>Marques représentées</span>
             </div>
-            <div class="hm-hero__slide" data-hm-slide data-name="Jetour Traveller T2" data-spec="4x4 Tout-Terrain · Blanc &amp; Noir" aria-hidden="true">
-              <img src="/src/assets/images/showroom-jetour-traveller-t2.webp" alt="Jetour Traveller T2, 4x4 tout-terrain blanc et noir" width="1200" height="760" loading="lazy" decoding="async" />
+            <div class="hm-hero__stat">
+              <b>2</b>
+              <span>Pays d’approvisionnement</span>
+            </div>
+            <div class="hm-hero__stat">
+              <b>7j/7</b>
+              <span>Toujours ouvert à votre service</span>
             </div>
           </div>
         </div>
@@ -176,30 +240,6 @@
               <h3 class="hm-svc__title">Livraison &amp; remise des clés</h3>
               <p class="hm-svc__meta">Ouagadougou et région, sans surprise.</p>
             </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================================================ Chiffres clés -->
-      <section class="hm-section hm-section--soft" aria-label="AUTO SÛRE SARL en chiffres">
-        <div class="sy-wrap">
-          <div class="hm-stats">
-            <div class="hm-stat">
-              <span class="hm-stat__value">18</span>
-              <span class="hm-stat__label">Véhicules au catalogue</span>
-            </div>
-            <div class="hm-stat">
-              <span class="hm-stat__value">12</span>
-              <span class="hm-stat__label">Marques représentées</span>
-            </div>
-            <div class="hm-stat">
-              <span class="hm-stat__value">2</span>
-              <span class="hm-stat__label">Pays d’approvisionnement</span>
-            </div>
-            <div class="hm-stat">
-              <span class="hm-stat__value">7j/7</span>
-              <span class="hm-stat__label">Toujours ouvert à votre service</span>
-            </div>
           </div>
         </div>
       </section>
@@ -514,5 +554,6 @@
 
     <script type="module" src="/src/site.js"></script>
     <script type="module" src="/src/home.js"></script>
+    <script type="module" src="/src/hero-search.js"></script>
   </body>
 </html>

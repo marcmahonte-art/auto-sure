@@ -1,0 +1,408 @@
+/* ==========================================================================
+   AUTO SÛRE SARL — Héro plein écran « studio ».
+   Composition reprise de la page Klass (sur-titre, grand titre, voiture,
+   carte de recherche) sur un fond de studio bleu nuit. Le reste des textes
+   passe en clair pour rester lisible sur ce fond sombre.
+   ========================================================================== */
+
+.hm-hero {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  padding: 56px 0 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: #050911;
+  background-image:
+    linear-gradient(180deg, rgba(2, 6, 14, 0.55) 0%, rgba(2, 6, 14, 0.18) 45%, rgba(2, 6, 14, 0.72) 100%),
+    url("/src/assets/images/hero/studio-fond.webp");
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Léger voile pour asseoir le titre dans la brume. */
+.hm-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: radial-gradient(62% 46% at 50% 30%, rgba(2, 6, 14, 0.42) 0%, rgba(2, 6, 14, 0) 100%);
+  pointer-events: none;
+}
+
+.hm-hero .sy-wrap {
+  position: relative;
+  z-index: 1;
+}
+
+/* L'en-tête du site devient sombre pour épouser le héro. */
+.sy-home .site-header {
+  background: #050911;
+  border-bottom-color: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+.sy-home .site-header nav a {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.sy-home .site-header nav a:hover,
+.sy-home .site-header nav a[aria-current="page"] {
+  color: #fff;
+}
+
+.sy-home .site-header .header-action {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.32);
+}
+
+.sy-home .site-header .header-action:hover {
+  background: #fff;
+  color: #151413;
+}
+
+.hm-hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 0;
+}
+
+.hm-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.74);
+  font: 500 10px var(--sy-font);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.hm-hero__eyebrow::before,
+.hm-hero__eyebrow::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  background: var(--sy-red);
+}
+
+.hm-hero__title {
+  max-width: 22ch;
+  margin: 18px 0 0;
+  color: #fff;
+  font-family: var(--sy-font);
+  font-size: clamp(36px, 5.2vw, 72px);
+  font-weight: 500;
+  line-height: 0.94;
+  letter-spacing: -0.038em;
+  text-transform: uppercase;
+}
+
+.hm-hero__title span {
+  display: block;
+}
+
+.hm-hero__title em {
+  color: var(--sy-red);
+  font-style: normal;
+}
+
+/* ------------------------------------------------------------- La scène */
+
+.hm-hero__stage {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin-top: clamp(6px, 1.4vw, 22px);
+}
+
+.hm-hero__frame {
+  position: relative;
+  width: min(1020px, 96vw);
+  margin: 0 auto;
+}
+
+.hm-hero__car {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 34px 30px rgba(0, 0, 0, 0.62));
+}
+
+/* ------------------------------------------------- Carte de recherche */
+
+.hm-hero__search {
+  position: relative;
+  z-index: 3;
+  width: min(880px, 100%);
+  margin: 26px auto 0;
+  padding: 16px 20px 18px;
+  border: 1px solid var(--sy-line);
+  background: #fff;
+  box-shadow: 0 24px 54px rgba(21, 20, 19, 0.1);
+}
+
+.hm-search__modes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.hm-search__mode {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 15px;
+  border: 1px solid transparent;
+  border-radius: var(--sy-pill-radius, 30px);
+  background: none;
+  color: var(--sy-muted);
+  font-family: var(--sy-font);
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--sy-fast), color var(--sy-fast),
+    border-color var(--sy-fast);
+}
+
+.hm-search__mode:hover {
+  background: #f3f2ef;
+  color: var(--sy-ink);
+}
+
+.hm-search__mode.is-active {
+  background: var(--sy-ink);
+  color: #fff;
+}
+
+.hm-search__form {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr) minmax(0, 0.9fr) minmax(0, 0.8fr) auto;
+  align-items: stretch;
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hm-search__field {
+  min-width: 0;
+  margin-right: 16px;
+  padding: 4px 16px 4px 0;
+  border-right: 1px solid var(--sy-line);
+}
+
+.hm-search__field:last-of-type {
+  margin-right: 12px;
+}
+
+.hm-search__field label {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--sy-muted);
+  font: 500 9px var(--sy-font);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hm-search__field input,
+.hm-search__field select {
+  width: 100%;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--sy-ink);
+  font-family: var(--sy-font);
+  font-size: 14px;
+  line-height: 1.4;
+  outline-offset: 2px;
+  appearance: none;
+}
+
+.hm-search__field input::placeholder {
+  color: #9a968f;
+}
+
+.hm-search__field select {
+  padding-right: 18px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2366625c' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-position: 100% 50%;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.hm-search__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border: 1px solid var(--sy-red);
+  background: var(--sy-red);
+  color: #fff;
+  font-family: var(--sy-font);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background-color var(--sy-fast), border-color var(--sy-fast);
+}
+
+.hm-search__submit:hover {
+  background: #b30e0e;
+  border-color: #b30e0e;
+}
+
+.hm-search__submit svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.hm-search__note {
+  margin: 10px 0 0;
+  color: var(--sy-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* --------------------------------------------------------- Chiffres clés
+   Posés sur le bas du héro, comme la bande de stats de la référence. */
+
+.hm-hero__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: min(880px, 100%);
+  margin: clamp(30px, 4vw, 52px) auto 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hm-hero__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 20px 0 26px;
+  text-align: left;
+}
+
+.hm-hero__stat + .hm-hero__stat {
+  padding-left: 26px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hm-hero__stat b {
+  color: #fff;
+  font: 400 26px var(--sy-font);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.hm-hero__stat span {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+/* ---------------------------------------------------------- Responsive */
+
+@media (max-width: 989px) {
+  .hm-hero {
+    padding-top: 48px;
+  }
+
+  .hm-hero__frame {
+    width: min(100%, 720px);
+  }
+
+  .hm-search__form {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px 0;
+  }
+
+  .hm-search__field {
+    padding: 8px 12px 8px 0;
+    border-bottom: 1px solid var(--sy-line);
+  }
+
+  .hm-search__field:nth-of-type(2),
+  .hm-search__field:nth-of-type(4) {
+    border-right: 0;
+  }
+
+  .hm-search__field:nth-of-type(3) {
+    grid-column: 1 / -1;
+    margin-right: 0;
+    border-right: 0;
+  }
+
+  .hm-search__submit {
+    grid-column: 1 / -1;
+    padding: 14px;
+  }
+
+  .hm-hero__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hm-hero__stat:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .hm-hero__stat:nth-child(4) {
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+}
+
+@media (max-width: 749px) {
+  .hm-hero__title {
+    font-size: clamp(32px, 9.4vw, 52px);
+  }
+
+  .hm-hero__eyebrow {
+    letter-spacing: 0.16em;
+  }
+
+  .hm-hero__search {
+    padding: 14px 16px 16px;
+  }
+
+  .hm-search__form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hm-search__field {
+    border-right: 0;
+  }
+
+  .hm-hero__stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hm-hero__stat {
+    padding: 16px 0;
+  }
+
+  .hm-hero__stat + .hm-hero__stat {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .hm-hero__stat:nth-child(3),
+  .hm-hero__stat:nth-child(4) {
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+}

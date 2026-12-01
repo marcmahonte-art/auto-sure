@@ -1,0 +1,22 @@
+Photos studio du héro
+=====================
+
+Déposez ici les photos destinées au grand carrousel de la page d'accueil.
+
+Noms de fichiers attendus (format .webp, .jpg ou .png accepté) :
+
+  studio-01.webp   ->  Toyota Camry SE Hybrid   (Berline · Blanc nacré)
+  studio-02.webp   ->  Skynomad SUV             (Grand SUV · Gris anthracite)
+  studio-03.webp   ->  Jetour Traveller T2      (4x4 Tout-Terrain · Blanc & Noir)
+
+La page d'accueil charge automatiquement ces fichiers. Si l'un d'eux est
+absent, un visuel de secours (le rendu catalogue correspondant) s'affiche
+à sa place : le carrousel fonctionne dans tous les cas.
+
+Conseils de prise de vue
+------------------------
+- Sujet de trois quarts avant, légèrement en contre-plongée.
+- Fond uni et neutre (gris clair, blanc cassé) : le héro est clair,
+  une voiture sombre ou blanche ressortira mieux.
+- Ratio conseillé 1679 x 882 (environ 1.9:1), paysage.
+- Exportez en .webp qualité 82 : le fichier reste léger pour le mobile.

@@ -6,182 +6,6 @@
    accent bleu #0B2FC9, accent rouge #DC1414, rayons à 0.
    ========================================================================== */
 
-/* --------------------------------------------------------------- Héro */
-
-.hm-hero {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-  align-items: center;
-  gap: 0;
-  min-height: min(760px, calc(100vh - 88px));
-  padding: 0 0 0 max(40px, calc((100vw - 1360px) / 2 + 40px));
-  border-bottom: 1px solid var(--sy-line);
-  background: var(--sy-surface);
-  overflow: hidden;
-}
-
-.hm-hero__copy {
-  position: relative;
-  z-index: 3;
-  padding: 72px 0 96px;
-  max-width: 560px;
-}
-
-.hm-hero__eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 24px;
-  color: var(--sy-muted);
-  font: 500 10px var(--sy-font);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-}
-
-.hm-hero__eyebrow::before {
-  content: "";
-  width: 28px;
-  height: 1px;
-  background: var(--sy-red);
-  flex: 0 0 auto;
-}
-
-.hm-hero__title {
-  margin: 0;
-  color: var(--sy-ink);
-  font-family: var(--sy-font);
-  font-size: clamp(42px, 5.4vw, 74px);
-  font-weight: 400;
-  line-height: 0.98;
-  letter-spacing: -0.035em;
-}
-
-.hm-hero__title em {
-  font-style: normal;
-  color: var(--sy-muted);
-}
-
-.hm-hero__model {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px 14px;
-  margin: 28px 0 0;
-  padding-top: 24px;
-  border-top: 1px solid var(--sy-line);
-  max-width: 460px;
-}
-
-.hm-hero__model-name {
-  color: var(--sy-ink);
-  font: 500 15px var(--sy-font);
-  letter-spacing: -0.01em;
-}
-
-.hm-hero__model-spec {
-  color: var(--sy-muted);
-  font: 400 12px var(--sy-font);
-}
-
-.hm-hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 32px;
-}
-
-/* Scène : la voiture sur un fond clair, cerclée d'un filet. */
-.hm-hero__stage {
-  position: relative;
-  align-self: stretch;
-  display: grid;
-  place-items: center;
-  padding: 48px max(56px, calc((100vw - 1360px) / 2 + 40px)) 48px 24px;
-  border-left: 1px solid var(--sy-line);
-}
-
-.hm-hero__ring {
-  position: absolute;
-  width: min(74%, 520px);
-  aspect-ratio: 1;
-  border: 1px solid var(--sy-line);
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.hm-hero__slides {
-  position: relative;
-  width: 100%;
-  max-width: 720px;
-  aspect-ratio: 1200 / 760;
-  z-index: 2;
-}
-
-.hm-hero__slide {
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-  transform: translateY(10px) scale(0.99);
-  transition: opacity 620ms ease, transform 720ms ease;
-  pointer-events: none;
-}
-
-.hm-hero__slide.is-on {
-  opacity: 1;
-  transform: none;
-  pointer-events: auto;
-}
-
-.hm-hero__slide img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.hm-hero__dots {
-  display: flex;
-  align-items: center;
-  gap: 0;
-  margin-top: 40px;
-}
-
-.hm-hero__dot {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 18px 10px 0;
-  border: 0;
-  background: none;
-  color: var(--sy-muted);
-  font: 500 10px var(--sy-font);
-  letter-spacing: 0.12em;
-  cursor: pointer;
-  transition: color var(--sy-fast);
-}
-
-.hm-hero__dot::before {
-  content: "";
-  width: 26px;
-  height: 2px;
-  background: var(--sy-line);
-  transition: background-color var(--sy-fast), width var(--sy-fast);
-}
-
-.hm-hero__dot[aria-current="true"] {
-  color: var(--sy-ink);
-}
-
-.hm-hero__dot[aria-current="true"]::before {
-  width: 40px;
-  background: var(--sy-red);
-}
-
-.hm-hero__dot:hover {
-  color: var(--sy-ink);
-}
-
 /* ------------------------------------------------- Bandeau de réassurance */
 
 .hm-ticker {
@@ -581,47 +405,6 @@
   transform: translateX(3px);
 }
 
-/* ---------------------------------------------------------- Chiffres clés */
-
-.hm-stats {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid var(--sy-line);
-}
-
-.hm-stat {
-  padding: 40px 32px;
-  border-right: 1px solid var(--sy-line);
-}
-
-.hm-stat:first-child {
-  padding-left: 0;
-}
-
-.hm-stat:last-child {
-  border-right: 0;
-}
-
-.hm-stat__value {
-  display: block;
-  color: var(--sy-ink);
-  font-family: var(--sy-font);
-  font-size: clamp(32px, 3.6vw, 46px);
-  font-weight: 400;
-  line-height: 1;
-  letter-spacing: -0.03em;
-}
-
-.hm-stat__label {
-  display: block;
-  margin-top: 12px;
-  color: var(--sy-muted);
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  line-height: 1.5;
-}
-
 /* ------------------------------------------------------- Cartes véhicules */
 
 .hm-car {
@@ -975,52 +758,14 @@ a.hm-cta__contact:hover dd,
 /* ---------------------------------------------------------- Responsive */
 
 @media (max-width: 1080px) {
-  .hm-hero {
-    grid-template-columns: 1fr;
-    padding: 0 0 0 32px;
-    min-height: 0;
-  }
-
-  .hm-hero__copy {
-    padding: 56px 32px 40px 0;
-    max-width: none;
-  }
-
-  .hm-hero__stage {
-    border-left: 0;
-    border-top: 1px solid var(--sy-line);
-    padding: 32px 32px 56px 0;
-  }
-
-  .hm-hero__ring {
-    display: none;
-  }
-
   .hm-about__grid,
   .hm-cta__grid {
     grid-template-columns: 1fr;
     gap: 40px;
   }
 
-  .hm-stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .hm-svc-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .hm-stat:nth-child(2n) {
-    border-right: 0;
-    padding-right: 0;
-  }
-
-  .hm-stat:nth-child(2n + 1) {
-    padding-left: 0;
-  }
-
-  .hm-stat:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--sy-line);
   }
 
   .hm-steps {
@@ -1049,18 +794,6 @@ a.hm-cta__contact:hover dd,
 }
 
 @media (max-width: 720px) {
-  .hm-hero {
-    padding-left: 20px;
-  }
-
-  .hm-hero__copy {
-    padding-right: 20px;
-  }
-
-  .hm-hero__stage {
-    padding-right: 20px;
-  }
-
   .hm-about,
   .hm-section,
   .hm-cta {
@@ -1075,10 +808,6 @@ a.hm-cta__contact:hover dd,
     padding: 14px 18px 14px 0;
     margin-right: 18px;
     font-size: 10px;
-  }
-
-  .hm-stats {
-    grid-template-columns: 1fr;
   }
 
   .hm-svc-grid {
@@ -1098,20 +827,6 @@ a.hm-cta__contact:hover dd,
     padding-top: 44px;
   }
 
-  .hm-stat {
-    border-right: 0;
-    border-bottom: 1px solid var(--sy-line);
-    padding: 24px 0;
-  }
-
-  .hm-stat:nth-child(2n) {
-    padding-right: 0;
-  }
-
-  .hm-stat:last-child {
-    border-bottom: 0;
-  }
-
   .hm-cta__contact {
     flex-direction: column;
     gap: 4px;
@@ -1120,4 +835,23 @@ a.hm-cta__contact:hover dd,
   .hm-cta__contact dd {
     text-align: left;
   }
+}
+
+/* ------------------------------------------------- Bandeau de recherche
+   Message affiché sur le catalogue quand la recherche du héro a renvoyé
+   des critères (ou rien trouvé). */
+
+.sy-catalogue-notice {
+  margin: 0 0 24px;
+  padding: 14px 18px;
+  border: 1px solid var(--sy-line);
+  background: var(--sy-soft);
+  color: var(--sy-ink);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.sy-catalogue-notice[data-variant="empty"] {
+  border-color: var(--sy-red);
+  background: #fdf3f3;
 }
